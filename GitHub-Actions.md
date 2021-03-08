@@ -1,3 +1,10 @@
+Create the following repository secrets:
+
+- ARM_CLIENT_ID
+- ARM_CLIENT_SECRET
+- ARM_TENANT_ID
+- ARM_SUBSCRIPTION_ID
+
 Run either the `bash` or `powershell` script blocks from within the root of repository.
 
 ```bash
@@ -21,10 +28,3 @@ Copy-Item -Path ./.github/templates/simple/* -Destination ./.github/workflows/ -
 # Remove pipelines
 Remove-Item -Path ./.pipelines/ -Recurse -Force
 ```
-
-After running the script blocks, the following repository secrets will need to be created.
-
-- ARM_CLIENT_ID
-- ARM_CLIENT_SECRET
-- ARM_TENANT_ID
-- ARM_SUBSCRIPTION_ID
