@@ -5,4 +5,4 @@ Guides
   * [GitHub Actions](https://github.com/azure/azops-accelerator/wiki/github-actions)
   * [Azure Pipelines](https://github.com/azure/azops-accelerator/wiki/azure-pipelines)
 * [Troubleshooting](https://github.com/azure/azops-accelerator/wiki/troubleshooting)
-* [FAQ](https://github.com/azure/azops/wiki/frequently-asked-questions)
+* [FAQ](https://github.com/azure/azops-accelerator/wiki/frequently-asked-questions)
