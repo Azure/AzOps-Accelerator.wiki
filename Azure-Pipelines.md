@@ -4,13 +4,15 @@ Browse to [Azure DevOps](https://dev.azure.com), authenticate to the organisatio
 
 ## Create the repository
 
-Within the newly created project, import the [AzOps-Accelerator](https://github.com/Azure/AzOps-Accelerator) repository from GitHub.
+Within the newly created project, import the template repository from GitHub.
 
 ![Import the repository overview](./Media/Import-Repository.png)
 
+Provide the Clone URL of the AzOps Accelerator repository.
+
 ![Import the repository parameters](./Media/Import-Repository-2.png)
 
-Additional repository importing documentation can be found [here](https://docs.microsoft.com/azure/devops/repos/git/import-git-repository).
+Additional documentation can be found [here](https://docs.microsoft.com/azure/devops/repos/git/import-git-repository).
 
 ## Delete actions directory
 
