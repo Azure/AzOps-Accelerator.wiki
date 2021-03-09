@@ -54,6 +54,8 @@ else {
 
 ```
 
+## Scripts
+
 Run either the `bash` or `powershell` script blocks from within the root of repository.
 
 ```bash
