@@ -6,9 +6,9 @@ Browse to [Azure DevOps](https://dev.azure.com), authenticate to the organisatio
 
 Within the newly created project, import the [AzOps-Accelerator](https://github.com/Azure/AzOps-Accelerator) repository from GitHub.
 
-![Import](./Media/Import-Repository.png)
+![Import 1](./Media/Import-Repository.png)
 
-![Import](./Media/Import-Repository-2.png)
+![Import 2](./Media/Import-Repository-2.png)
 
 Additional repository importing documentation can be found [here](https://docs.microsoft.com/azure/devops/repos/git/import-git-repository).
 
