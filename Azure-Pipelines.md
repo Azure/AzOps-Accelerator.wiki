@@ -36,9 +36,11 @@ When creating the pipelines, create the following variables:
 - ARM_CLIENT_ID
 - ARM_CLIENT_SECRET
 
+Set the `ARM_CLIENT_SECRET` as secret.
+
 ![Variables](./Media/Pipeline-Variables.png)
 
-These variables are used to authenticate with Azure, that we generated in the Prerequisites script at the beginning.
+These variables will used to authenticate with Azure.
 
 ## Configure repository permissions
 
