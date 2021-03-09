@@ -1,12 +1,13 @@
 ## Create the project
 
-If you don't already have an Azure DevOps Project
+If you don't already have an Azure DevOps Project  
 Browse to [Azure DevOps](https://dev.azure.com), log in to the organisation and create a new private Project
 
 ## Create the repository
 
 Within the Azure DevOps project, import the [AzOps-Accelerator](https://github.com/Azure/AzOps-Accelerator) repository from GitHub.
-Repository importing documentation can be found [here](https://docs.microsoft.com/azure/devops/repos/git/import-git-repository).
+
+Additional repository importing documentation can be found [here](https://docs.microsoft.com/azure/devops/repos/git/import-git-repository).
 
 ![Importing a repository](./Media/Import-Repository.png)
 
