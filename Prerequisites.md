@@ -1,5 +1,3 @@
-## Prerequisites
-
 Please complete the following steps to create a Service Principal with the correct access for use in the Azure deployment pipelines. A PowerShell script is provided below that simplifies this process. The script uses the AzureAD PowerShell module, which you need to install as a Administrator.
 
 You may need to elevate your access to Azure before being able to create a root scoped assignment. For more information on how to do this, please refer to [this document](../EnterpriseScale-Setup-azure.md)
