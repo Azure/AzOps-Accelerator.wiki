@@ -1,6 +1,6 @@
 ## Create the project
 
-Browse to [Azure DevOps](https://dev.azure.com), authenticate to the organisation and create a new _Private_ or _Enterprise_ Project.
+Browse to [Azure DevOps](https://dev.azure.com), authenticate to the organisation and create a new _Private_ or _Enterprise_ project.
 
 ## Create the repository
 
@@ -12,41 +12,25 @@ Additional repository importing documentation can be found [here](https://docs.m
 
 ## Configure the pipelines
 
-Clone the repository and run either the PowerShell or Bash scripts within the repository.
-
-```bash
-# Copy templates to the root
-cp -R .pipelines/templates/simple/ .pipelines/
-
-# Edit the following files
-.pipelines/pull.yml
-.pipelines/push.yml
-```
-
-```powershell
-# Copy actions templates
-Copy-Item -Path ./.pipelines/templates/simple/* -Destination ./.pipelines/ -Recurse
-```
-
 Create two new pipelines, selecting the existing files:
 
-- .azure-pipelines/azops-pull.yml
-- .azure-pipelines/azops-push.yml
+- .pipelines/pull.yml
+- .pipelines/push.yml
 
 It is a good practice to name these pipelines `AzOps - Pull` and `AzOps - Push` respectively (in both the YAML file, *and* the pipeline itself after you create it).
 
-![Creating a pipeline](./Media/Pipeline-Create.png)
+![Create](./Media/Pipeline-Create.png)
 
-When creating the pipelines, define a new secret variable to each of the pipelines.
+When creating the pipelines, create the following variables:
 
-This variable is the connection credentials to Azure, that we generated in the Prerequisites script at the beginning.
+- ARM_TENANT_ID
+- ARM_SUBSCRIPTION_ID
+- ARM_CLIENT_ID
+- ARM_CLIENT_SECRET
 
-- ARM_TENANT_ID - Set as the value of the Azure AD Tenant Id
-- ARM_SUBSCRIPTION_ID -
-- ARM_CLIENT_ID -
-- ARM_CLIENT_SECRET -
+![Variables](./Media/Pipeline-Variables.png)
 
-![Pipeline variable](./Media/Pipeline-Variables.png)
+These variables are used to authenticate with Azure, that we generated in the Prerequisites script at the beginning.
 
 ## Configure repository permissions
 
