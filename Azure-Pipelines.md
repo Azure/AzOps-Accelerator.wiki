@@ -1,5 +1,3 @@
-# Getting Started
-
 ## Create the project
 
 If you don't already have an Azure DevOps Project
