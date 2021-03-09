@@ -27,7 +27,7 @@ Create two new pipelines, selecting the existing files:
 
 It is a good practice to name these pipelines `AzOps - Pull` and `AzOps - Push` respectively (in both the YAML file, *and* the pipeline itself after you create it).
 
-![Create](./Media/Pipeline-Create.png)
+![Create the pipelines](./Media/Pipeline-Create.png)
 
 When creating the pipelines, create the following variables:
 
@@ -38,7 +38,7 @@ When creating the pipelines, create the following variables:
 
 Set the `ARM_CLIENT_SECRET` as secret.
 
-![Variables](./Media/Pipeline-Variables.png)
+![Set the pipeline variables](./Media/Pipeline-Variables.png)
 
 These variables will used to authenticate with Azure.
 
