@@ -8,6 +8,8 @@ Within the newly created project, import the [AzOps-Accelerator](https://github.
 
 ![Import](./Media/Import-Repository.png)
 
+![Import](./Media/Import-Repository-2.png)
+
 Additional repository importing documentation can be found [here](https://docs.microsoft.com/azure/devops/repos/git/import-git-repository).
 
 ## Configure the pipelines
