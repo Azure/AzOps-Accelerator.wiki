@@ -6,8 +6,6 @@ Browse to [Azure DevOps](https://dev.azure.com), authenticate to the organisatio
 
 Within the newly created project, import the template repository from GitHub.
 
-![Import the repository overview](./Media/Import-Repository.png)
-
 Provide the Clone URL of the AzOps Accelerator repository.
 
 ![Import the repository parameters](./Media/Import-Repository-2.png)
