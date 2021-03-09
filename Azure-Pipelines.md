@@ -1,19 +1,18 @@
 ## Create the project
 
-If you don't already have an Azure DevOps Project  
-Browse to [Azure DevOps](https://dev.azure.com), log in to the organisation and create a new private Project
+Browse to [Azure DevOps](https://dev.azure.com), authenticate to the organisation and create a new _Private_ or _Enterprise_ Project.
 
 ## Create the repository
 
-Within the Azure DevOps project, import the [AzOps-Accelerator](https://github.com/Azure/AzOps-Accelerator) repository from GitHub.
-
-Additional repository importing documentation can be found [here](https://docs.microsoft.com/azure/devops/repos/git/import-git-repository).
+Within the newly created project, import the [AzOps-Accelerator](https://github.com/Azure/AzOps-Accelerator) repository from GitHub.
 
 ![Importing a repository](./Media/Import-Repository.png)
 
+Additional repository importing documentation can be found [here](https://docs.microsoft.com/azure/devops/repos/git/import-git-repository).
+
 ## Configure the pipelines
 
-Run either the `bash` or `powershell` script blocks from within the root of repository.
+Clone the repository and run either the PowerShell or Bash scripts within the repository.
 
 ```bash
 # Copy templates to the root
@@ -22,25 +21,24 @@ cp -R .pipelines/templates/simple/ .pipelines/
 # Edit the following files
 .pipelines/pull.yml
 .pipelines/push.yml
-
-# Remove Actions
-rm -rf .github/
 ```
 
 ```powershell
 # Copy actions templates
 Copy-Item -Path ./.pipelines/templates/simple/* -Destination ./.pipelines/ -Recurse
-
-# Remove pipelines
-Remove-Item -Path ./.github/ -Recurse -Force
 ```
 
-*Create* two new pipelines, selecting the existing files `.azure-pipelines/azops-pull.yml` & `.azure-pipelines/azops-push.yml`.
+Create two new pipelines, selecting the existing files:
+
+- .azure-pipelines/azops-pull.yml
+- .azure-pipelines/azops-push.yml
+
 It is a good practice to name these pipelines `AzOps - Pull` and `AzOps - Push` respectively (in both the YAML file, *and* the pipeline itself after you create it).
 
 ![Creating a pipeline](./Media/Pipeline-Create.png)
 
 When creating the pipelines, define a new secret variable to each of the pipelines.
+
 This variable is the connection credentials to Azure, that we generated in the Prerequisites script at the beginning.
 
 - ARM_TENANT_ID - Set as the value of the Azure AD Tenant Id
@@ -97,9 +95,15 @@ Once the discovery process has completed, select the Pull Request that was autom
 1. If you enabled Environment approvals, there will be An `Az-Ops Push` Build queued that needs approval.
 2. Complete the pull request with a `Squash commit`, deleting the system branch.
 
-![Repo policy](./Media/Pull-Request-Verify.png)
+![Verify](./Media/Pull-Request-Verify.png)
 
 The current Azure environment is now represented in your repository, there will be an `azops` folder of the `main` branch. By default the `AzOps Pull` pipeline will run every 6 hours, however you can invoke this action at any time when you suspect configuration drift due to Out of Band changes in Azure.
+
+## Delete GitHub folder
+
+As this deployment will be configured for Azure Pipelines it is safe to delete the `.github` folder.
+
+![Actions](./Media/Delete-Actions.png)
 
 ## Supported scenarios
 
