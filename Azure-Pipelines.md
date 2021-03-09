@@ -31,14 +31,9 @@ It is a good practice to name these pipelines `AzOps - Pull` and `AzOps - Push` 
 
 When creating the pipelines, create the following variables:
 
-- ARM_TENANT_ID
-- ARM_SUBSCRIPTION_ID
-- ARM_CLIENT_ID
-- ARM_CLIENT_SECRET
+![Set the pipeline variables](./Media/Pipeline-Variables.png)
 
 Set the `ARM_CLIENT_SECRET` as secret.
-
-![Set the pipeline variables](./Media/Pipeline-Variables.png)
 
 These variables will used to authenticate with Azure.
 
