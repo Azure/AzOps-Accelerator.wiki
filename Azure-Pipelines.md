@@ -12,6 +12,12 @@ Within the newly created project, import the [AzOps-Accelerator](https://github.
 
 Additional repository importing documentation can be found [here](https://docs.microsoft.com/azure/devops/repos/git/import-git-repository).
 
+## Delete actions directory
+
+As this deployment will be configured for Azure Pipelines it is safe to delete the `.github` folder.
+
+![Actions](./Media/Delete-Actions.png)
+
 ## Configure the pipelines
 
 Create two new pipelines, selecting the existing files:
@@ -74,7 +80,7 @@ The following steps will be executed automatically to ensure that the current Az
 - If changes are detected that is not represented in your `main` branch, it will create `system` branch representing your current configuration as ARM templates parameter file.
 - Create a Pull Request (PR) with the name `Azure Change Notification` (`system` -> `main`) and auto-merge into `main`.
 
-## Verify the Pull Request
+## Verify the pull request
 
 Once the discovery process has completed, select the Pull Request that was automatically created (`Azure Change Notification`). Verify the changes discovered by clicking in the Files tab within the PR. In order to accept these changes into your `main` branch:
 
@@ -84,12 +90,6 @@ Once the discovery process has completed, select the Pull Request that was autom
 ![Verify](./Media/Pull-Request-Verify.png)
 
 The current Azure environment is now represented in your repository, there will be an `azops` folder of the `main` branch. By default the `AzOps Pull` pipeline will run every 6 hours, however you can invoke this action at any time when you suspect configuration drift due to Out of Band changes in Azure.
-
-## Delete GitHub folder
-
-As this deployment will be configured for Azure Pipelines it is safe to delete the `.github` folder.
-
-![Actions](./Media/Delete-Actions.png)
 
 ## Supported scenarios
 
