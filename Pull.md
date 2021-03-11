@@ -11,7 +11,7 @@ Switch branches from the main branch to a newly created automated branch.
 
 **Dependencies** - _Install required PowerShell modules_  
 Download and install Pre-release version of the AzOps module.  
-Download and install Az.Accounts, Az.Billing, Az.Resources and PSFramework as their dependencies of the AzOps module.
+Download and install Az.Accounts, Az.Billing, Az.Resources and PSFramework modules.
 
 **Connect** - _Authenticate Azure PowerShell session_  
 Authenticate the PowerShell session on the runner via Service Principals to allow interactions with Azure Resource Manager.
