@@ -14,7 +14,7 @@ Download and install Pre-release version of the AzOps module.
 Download and install Az.Accounts, Az.Billing, Az.Resources and PSFramework modules.
 
 **Connect** - _Authenticate Azure PowerShell session_  
-Authenticate the PowerShell session on the runner via Service Principals to allow interactions with Azure Resource Manager.
+Authenticate the PowerShell session on the runner via Service Principal.
 
 **Initialize** - _Generate local state_  
 Generate a local file system structure of the Azure Resource Manager hierarchy within the runner.
