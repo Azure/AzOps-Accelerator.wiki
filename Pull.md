@@ -1,7 +1,7 @@
 Overview of the stages which the Pull tasks execute:
 
-**Checkout** - Pull repository source  
-_This stage checkouts out the repository source code from the Source Control Platform to the CI/CD runner._
+**Checkout** - _Pull repository source_  
+This stage checkouts out the repository source code from the Source Control Platform to the CI/CD runner.
 
 **Configure** - Setup Git global configs  
 _Setup the local git command line tools to allow to commit and push changes back to the repository._
