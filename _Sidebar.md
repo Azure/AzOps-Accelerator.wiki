@@ -8,6 +8,6 @@ Guides
 * [Templates](https://github.com/azure/azops-accelerator/wiki/templates)
   * [Pull](https://github.com/azure/azops-accelerator/wiki/pull)
   * [Push](https://github.com/azure/azops-accelerator/wiki/push)
-* [Private Feeds](https://github.com/azure/azops/wiki/private-feeds)
+* [Private Feeds](https://github.com/azure/azops-accelerator/wiki/private-feeds)
 * [Troubleshooting](https://github.com/azure/azops-accelerator/wiki/troubleshooting)
 * [FAQ](https://github.com/azure/azops-accelerator/wiki/frequently-asked-questions)
