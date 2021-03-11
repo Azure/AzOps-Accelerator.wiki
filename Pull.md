@@ -28,7 +28,7 @@ _If the previous step is true, add the file changes into the index ready for com
 **Commit** - Record changes to the repository  
 _Make a note of the changes within the index for the git log_
 
-**Push** - Update remote refs along with associated objects
+**Push** - Update remote refs along with associated objects  
 _Push the newly committed changes from the local automated branch to a new remote automated branch._
 
 **Merge** - Create pull request and merge into base ref  
