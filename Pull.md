@@ -10,7 +10,7 @@ _Setup the local git command line tools to allow to commit and push changes back
 _Switch branches from the main branch to a newly created automated branch._
 
 **Dependencies** - Install required PowerShell modules  
-_Download and install Pre-release version of the AzOps module._
+_Download and install Pre-release version of the AzOps module._  
 _Download and install Az.Accounts, Az.Billing, Az.Resources and PSFramework as their dependencies of the AzOps module._
 
 **Connect** - Authenticate Azure PowerShell session  
