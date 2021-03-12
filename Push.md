@@ -1,6 +1,6 @@
 Overview of the stages which the Push tasks execute:
 
-## Pre:
+### Pre:
 
 **Checkout** - _Pull repository source_  
 This stage checkouts out the repository source code from the Source Control Platform to the CI/CD runner.
@@ -21,7 +21,7 @@ Validate if there have been any changes within Azure Resource Manager and the Gi
 **Issue** - _Write issue and stop workflow_
 If changes are detected within the Git Diff then halt the workflow and write warning message to Pull Request.
 
-Push:
+### Push:
 
 
-Post:
+### Post:
