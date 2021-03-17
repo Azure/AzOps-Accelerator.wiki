@@ -78,7 +78,7 @@ az pipelines variable create \
 
 These variables will used to authenticate with Azure.
 
-### Configure repository permissions
+### Configure permissions
 
 The build service account must have the following permissions on the repository:
 
