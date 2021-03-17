@@ -14,6 +14,10 @@
 
 Browse to [Azure DevOps](https://dev.azure.com), authenticate to the organisation and create a new _Private_ or _Enterprise_ project.
 
+Ensure that the Version Control is selected with *Git*
+
+![Create the project](./Media/Pipelines/Project-Creation.png)
+
 ---
 
 ### Import repository
@@ -45,7 +49,7 @@ Create two new pipelines, selecting the existing files:
 
 It is a good practice to name these pipelines `AzOps - Pull` and `AzOps - Push` respectively (in both the YAML file, *and* the pipeline itself after you create it).
 
-![Create the pipelines](./Media/Pipelines/Pipeline-Create.png)
+![Create the pipelines](./Media/Pipelines/Pipeline-Creation.png)
 
 When creating the pipelines, create the following variables:
 
