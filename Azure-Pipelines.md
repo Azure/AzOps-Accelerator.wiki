@@ -8,7 +8,7 @@ Within the newly created project, import the template repository from GitHub.
 
 Provide the Clone URL of the AzOps Accelerator repository.
 
-![Import the repository parameters](./Media/Import-Repository-2.png)
+![Import the repository parameters](./Media/Pipelines/Import-Repository.png)
 
 Additional documentation can be found [here](https://docs.microsoft.com/azure/devops/repos/git/import-git-repository).
 
@@ -16,7 +16,7 @@ Additional documentation can be found [here](https://docs.microsoft.com/azure/de
 
 As this deployment will be configured for Azure Pipelines it is safe to delete the `.github` folder.
 
-![Actions](./Media/Delete-Actions.png)
+![Actions](./Media/Pipelines/Delete-Actions.png)
 
 ## Configure the pipelines
 
@@ -27,11 +27,11 @@ Create two new pipelines, selecting the existing files:
 
 It is a good practice to name these pipelines `AzOps - Pull` and `AzOps - Push` respectively (in both the YAML file, *and* the pipeline itself after you create it).
 
-![Create the pipelines](./Media/Pipeline-Create.png)
+![Create the pipelines](./Media/Pipelines/Pipeline-Create.png)
 
 When creating the pipelines, create the following variables:
 
-![Set the pipeline variables](./Media/Pipeline-Variables.png)
+![Set the pipeline variables](./Media/Pipelines/Pipeline-Variables.png)
 
 Set the `ARM_CLIENT_SECRET` as secret.
 
@@ -81,14 +81,14 @@ Navigate to the project settings, within the *Repos* section, select *Repositori
 
 Select the *[Project] Build Service ([Organization])* account, and configure the permissions above.
 
-![Configure the Repository Permissions](./Media/Repository-Permissions.png)
+![Configure the Repository Permissions](./Media/Pipelines/Repository-Permissions.png)
 
 ## Configure repository branch policies
 
 In order for the `AzOps - Push` pipeline to run, set the repository `main` branch to [require build verification](https://docs.microsoft.com/azure/devops/repos/git/branch-policies) using most of default settings, but do define a path filter `/azops/*`.
 
-![Build Policy](./Media/Branch-Policies.png)
+![Build Policy](./Media/Pipelines/Branch-Policies.png)
 
 It is also recommend to allow only `squash` merge types from branches into `main`.
 
-![Repo policy](./Media/Merge-Types.png)
+![Repo policy](./Media/Pipelines/Merge-Types.png)
