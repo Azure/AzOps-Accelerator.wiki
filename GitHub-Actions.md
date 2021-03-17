@@ -1,4 +1,9 @@
-## Create the repository
+### In this article
+
+- [Create the repository](#create-repository)
+- [Configure the repository](#configure-repository)
+
+### Create repository
 
 Browse to the [AzOps Accelerator](https://github.com/azure/azops-accelerator), and select *Use this template*
 
@@ -12,7 +17,7 @@ There is no need to include all branches as all latest stable changes reside wit
 
 ![Configure the repository](./Media/Actions/Repository-Configuration.png)
 
-## Configure the repository
+### Configure the repository
 
 Navigate to *settings* on the newly created repository, select the *Secrets* section.
 
