@@ -7,9 +7,13 @@
 - [Configure the permissions](#configure-permissions)
 - [Configure the branch polices](#configure-branch-policies)
 
+---
+
 ### Create project
 
 Browse to [Azure DevOps](https://dev.azure.com), authenticate to the organisation and create a new _Private_ or _Enterprise_ project.
+
+---
 
 ### Import repository
 
@@ -21,11 +25,15 @@ Provide the Clone URL of the AzOps Accelerator repository.
 
 Additional documentation can be found [here](https://docs.microsoft.com/azure/devops/repos/git/import-git-repository).
 
+---
+
 ### Remove actions directory
 
 As this deployment will be configured for Azure Pipelines it is safe to delete the `.github` folder.
 
 ![Actions](./Media/Pipelines/Delete-Actions.png)
+
+---
 
 ### Configure pipelines
 
@@ -110,6 +118,8 @@ az pipelines variable create \
 
 These variables will used to authenticate with Azure.
 
+---
+
 ### Configure permissions
 
 The build service account must have the following permissions on the repository:
@@ -123,6 +133,8 @@ Navigate to the project settings, within the *Repos* section, select *Repositori
 Select the *[Project] Build Service ([Organization])* account, and configure the permissions above.
 
 ![Configure the Repository Permissions](./Media/Pipelines/Repository-Permissions.png)
+
+---
 
 ### Configure branch policies
 
