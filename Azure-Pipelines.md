@@ -73,23 +73,19 @@ These variables will used to authenticate with Azure.
 
 The build service account must have the following permissions on the repository:
 
-- `<Project>\Contributors`
+- `Contribute`
+- `Contribute to pull requests`
+- `Create branch`
 
-In the *Repository* - *Manage Repository* - *Permissions* screen, ensure that in the Repository permissions that the Contributors group has the `Force Push` permission set to Allow.
+Navigate to the project settings, within the *Repos* section, select *Repositories*, select the newly created repository.
 
-![Force Push](./Media/Repository-Permissions.png)
+Select the *[Project] Build Service ([Organization])* account, and configure the permissions above.
 
-Whilst on the Repository Permissions screen, find the Build User in the list and copy their name for the next step.
-
-![Build service username](./Media/Repository-Permissions-2.png)
-
-Finally, add the user to the Contributor group in *Project Settings* - *Permissions* - *Contributors* - *Members*.
-
-![Permissions](./Media/Repository-Permissions-3.png)
+![Configure the Repository Permissions](./Media/Repository-Permissions.png)
 
 ## Configure repository branch policies
 
-In order for the `AzOps Push` pipeline to run, set the repository `main` branch to [require build verification](https://docs.microsoft.com/en-us/azure/devops/repos/git/branch-policies) using most of default settings, but do define a path filter `/azops/*`.
+In order for the `AzOps - Push` pipeline to run, set the repository `main` branch to [require build verification](https://docs.microsoft.com/azure/devops/repos/git/branch-policies) using most of default settings, but do define a path filter `/azops/*`.
 
 ![Build Policy](./Media/Branch-Policies.png)
 
