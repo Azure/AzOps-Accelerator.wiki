@@ -35,6 +35,38 @@ When creating the pipelines, create the following variables:
 
 Set the `ARM_CLIENT_SECRET` as secret.
 
+The variables can also be created using the Azure CLI:
+
+```azurecli
+az pipelines variable create \
+    --name 'ARM_TENANT_ID' \
+    --project '<ProjectName>' \
+    --pipeline-name 'AzOps - Pull' \
+    --secret false \
+    --value ''
+
+az pipelines variable create \
+    --name 'ARM_SUBSCRIPTION_ID' \
+    --project '<ProjectName>' \
+    --pipeline-name 'AzOps - Pull' \
+    --secret false \
+    --value ''
+
+az pipelines variable create \
+    --name 'ARM_CLIENT_ID' \
+    --project '<ProjectName>' \
+    --pipeline-name 'AzOps - Pull' \
+    --secret false \
+    --value ''
+
+az pipelines variable create \
+    --name 'ARM_CLIENT_SECRET' \
+    --project '<ProjectName>' \
+    --pipeline-name 'AzOps - Pull' \
+    --secret true \
+    --value ''
+```
+
 These variables will used to authenticate with Azure.
 
 ## Configure repository permissions
