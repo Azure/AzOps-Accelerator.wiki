@@ -1,6 +1,25 @@
+## Create the repository
+
+Browse to the [AzOps Accelerator](https://github.com/azure/azops-accelerator), and select *Use this template*
+
+![Create the repository from the template](./Media/Actions/Template-Repository.png)
+
+Select whether the owner will be an organization or user and provide a repository name.
+
+We'd recommended creating the new repository as *private*.
+
+There is no need to include all branches as all latest stable changes reside within the main branch.
+
+![Configure the repository](./Media/Actions/Repository-Configuration.png)
+
+## Configure the repository
+
+Navigate to *settings* on the newly created repository, select the *Secrets* section.
+
 Create the following repository secrets:
 
-- ARM_CLIENT_ID
-- ARM_CLIENT_SECRET
-- ARM_TENANT_ID
-- ARM_SUBSCRIPTION_ID
+![Configure the repository secrets](./Media/Actions/Repository-Secrets.png)
+
+Select the *Options* sections, untick *Merge commits* and *Rebase merging*.
+
+![Configure the merge types](./Media/Actions/Merge-Types.png)
