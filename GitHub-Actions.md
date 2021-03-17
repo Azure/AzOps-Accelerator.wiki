@@ -3,6 +3,8 @@
 - [Create the repository](#create-repository)
 - [Configure the repository](#configure-repository)
 
+---
+
 ### Create repository
 
 Browse to the [AzOps Accelerator](https://github.com/azure/azops-accelerator), and select *Use this template*
@@ -16,6 +18,8 @@ We'd recommended creating the new repository as *private*.
 There is no need to include all branches as all latest stable changes reside within the main branch.
 
 ![Configure the repository](./Media/Actions/Repository-Configuration.png)
+
+---
 
 ### Configure the repository
 
