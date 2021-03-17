@@ -6,6 +6,7 @@
 - [Configure the pipelines](#configure-pipelines)
 - [Configure the permissions](#configure-permissions)
 - [Configure the branch polices](#configure-branch-policies)
+- [Snippets](#snippets)
 
 ---
 
@@ -52,7 +53,41 @@ When creating the pipelines, create the following variables:
 
 Set the `ARM_CLIENT_SECRET` as secret.
 
-The variables can also be created using the Azure CLI:
+These variables will used to authenticate with Azure.
+
+Please see the [scripts](#scripts) section for ways to implement the variables with Azure CLI.
+
+---
+
+### Configure permissions
+
+The build service account must have the following permissions on the repository:
+
+- `Contribute`
+- `Contribute to pull requests`
+- `Create branch`
+
+Navigate to the project settings, within the *Repos* section, select *Repositories*, select the newly created repository.
+
+Select the *[Project] Build Service ([Organization])* account, and configure the permissions above.
+
+![Configure the Repository Permissions](./Media/Pipelines/Repository-Permissions.png)
+
+---
+
+### Configure branch policies
+
+In order for the `AzOps - Push` pipeline to run, set the repository `main` branch to [require build verification](https://docs.microsoft.com/azure/devops/repos/git/branch-policies) using most of default settings, but do define a path filter `/azops/*`.
+
+![Build Policy](./Media/Pipelines/Branch-Policies.png)
+
+It is also recommend to allow only `squash` merge types from branches into `main`.
+
+![Repo policy](./Media/Pipelines/Merge-Types.png)
+
+### Scripts
+
+**Variable Creation**
 
 ```azurecli
 # Pipeline - Pull
@@ -115,33 +150,3 @@ az pipelines variable create \
     --secret true \
     --value ''
 ```
-
-These variables will used to authenticate with Azure.
-
----
-
-### Configure permissions
-
-The build service account must have the following permissions on the repository:
-
-- `Contribute`
-- `Contribute to pull requests`
-- `Create branch`
-
-Navigate to the project settings, within the *Repos* section, select *Repositories*, select the newly created repository.
-
-Select the *[Project] Build Service ([Organization])* account, and configure the permissions above.
-
-![Configure the Repository Permissions](./Media/Pipelines/Repository-Permissions.png)
-
----
-
-### Configure branch policies
-
-In order for the `AzOps - Push` pipeline to run, set the repository `main` branch to [require build verification](https://docs.microsoft.com/azure/devops/repos/git/branch-policies) using most of default settings, but do define a path filter `/azops/*`.
-
-![Build Policy](./Media/Pipelines/Branch-Policies.png)
-
-It is also recommend to allow only `squash` merge types from branches into `main`.
-
-![Repo policy](./Media/Pipelines/Merge-Types.png)
