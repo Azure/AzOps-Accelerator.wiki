@@ -47,6 +47,8 @@ Set the `ARM_CLIENT_SECRET` as secret.
 The variables can also be created using the Azure CLI:
 
 ```azurecli
+# Pipeline - Pull
+
 az pipelines variable create \
     --name 'ARM_TENANT_ID' \
     --project '<ProjectName>' \
@@ -72,6 +74,36 @@ az pipelines variable create \
     --name 'ARM_CLIENT_SECRET' \
     --project '<ProjectName>' \
     --pipeline-name 'AzOps - Pull' \
+    --secret true \
+    --value ''
+
+# Pipeline - Push
+
+az pipelines variable create \
+    --name 'ARM_TENANT_ID' \
+    --project '<ProjectName>' \
+    --pipeline-name 'AzOps - Push' \
+    --secret false \
+    --value ''
+
+az pipelines variable create \
+    --name 'ARM_SUBSCRIPTION_ID' \
+    --project '<ProjectName>' \
+    --pipeline-name 'AzOps - Push' \
+    --secret false \
+    --value ''
+
+az pipelines variable create \
+    --name 'ARM_CLIENT_ID' \
+    --project '<ProjectName>' \
+    --pipeline-name 'AzOps - Push' \
+    --secret false \
+    --value ''
+
+az pipelines variable create \
+    --name 'ARM_CLIENT_SECRET' \
+    --project '<ProjectName>' \
+    --pipeline-name 'AzOps - Push' \
     --secret true \
     --value ''
 ```
