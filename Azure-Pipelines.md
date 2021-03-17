@@ -1,11 +1,11 @@
 ### In this article
 
-- [Create project](#create-project)
-- [Import repository](#import-repository)
+- [Create the project](#create-project)
+- [Import the repository](#import-repository)
 - [Delete actions directory](#delete-actions-directory)
-- [Configure pipelines](#configure-pipelines)
-- [Configure permissions](#configure-permissions)
-- [Configure branch polices](#configure-branch-policies)
+- [Configure the pipelines](#configure-pipelines)
+- [Configure the permissions](#configure-permissions)
+- [Configure the branch polices](#configure-branch-policies)
 
 ### Create project
 
