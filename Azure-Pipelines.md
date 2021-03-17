@@ -2,7 +2,7 @@
 
 - [Create the project](#create-project)
 - [Import the repository](#import-repository)
-- [Delete actions directory](#delete-actions-directory)
+- [Remove actions directory](#remove-actions-directory)
 - [Configure the pipelines](#configure-pipelines)
 - [Configure the permissions](#configure-permissions)
 - [Configure the branch polices](#configure-branch-policies)
@@ -21,7 +21,7 @@ Provide the Clone URL of the AzOps Accelerator repository.
 
 Additional documentation can be found [here](https://docs.microsoft.com/azure/devops/repos/git/import-git-repository).
 
-### Delete actions directory
+### Remove actions directory
 
 As this deployment will be configured for Azure Pipelines it is safe to delete the `.github` folder.
 
