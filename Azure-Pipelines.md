@@ -1,10 +1,17 @@
-#
+### In this article
 
-## Create the project
+- [Create project](#create-project)
+- [Import repository](#import-repository)
+- [Delete actions directory](#delete-actions-directory)
+- [Configure pipelines](#configure-pipelines)
+- [Configure permissions](#configure-permissions)
+- [Configure branch polices](#configure-branch-policies)
+
+### Create project
 
 Browse to [Azure DevOps](https://dev.azure.com), authenticate to the organisation and create a new _Private_ or _Enterprise_ project.
 
-## Create the repository
+### Import repository
 
 Within the newly created project, import the template repository from GitHub.
 
@@ -14,13 +21,13 @@ Provide the Clone URL of the AzOps Accelerator repository.
 
 Additional documentation can be found [here](https://docs.microsoft.com/azure/devops/repos/git/import-git-repository).
 
-## Delete actions directory
+### Delete actions directory
 
 As this deployment will be configured for Azure Pipelines it is safe to delete the `.github` folder.
 
 ![Actions](./Media/Pipelines/Delete-Actions.png)
 
-## Configure the pipelines
+### Configure pipelines
 
 Create two new pipelines, selecting the existing files:
 
@@ -71,7 +78,7 @@ az pipelines variable create \
 
 These variables will used to authenticate with Azure.
 
-## Configure repository permissions
+### Configure repository permissions
 
 The build service account must have the following permissions on the repository:
 
@@ -85,7 +92,7 @@ Select the *[Project] Build Service ([Organization])* account, and configure the
 
 ![Configure the Repository Permissions](./Media/Pipelines/Repository-Permissions.png)
 
-## Configure repository branch policies
+### Configure branch policies
 
 In order for the `AzOps - Push` pipeline to run, set the repository `main` branch to [require build verification](https://docs.microsoft.com/azure/devops/repos/git/branch-policies) using most of default settings, but do define a path filter `/azops/*`.
 
