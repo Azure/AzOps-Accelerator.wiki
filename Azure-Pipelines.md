@@ -6,7 +6,7 @@
 - [Configure the pipelines](#configure-pipelines)
 - [Configure the permissions](#configure-permissions)
 - [Configure the branch polices](#configure-branch-policies)
-- [Snippets](#snippets)
+- [Quick-start Scripts](#scripts)
 
 ---
 
