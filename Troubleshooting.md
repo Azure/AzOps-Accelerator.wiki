@@ -2,7 +2,14 @@
 
 [Placeholder]
 
+To enable debug logging with the GitHub Actions workflow, follow this [link](https://docs.github.com/en/actions/managing-workflow-runs/enabling-debug-logging)
+
+
+---
+
 ## Azure Pipelines
+
+To enable debug logging within Azure Pipelines, please visit the [Product Documentation](https://docs.microsoft.com/en-us/azure/devops/pipelines/troubleshooting/review-logs?view=azure-devops).
 
 TF401027: You need the Git 'ForcePush' permission to perform this action
 As part of Step 4, you need to either allow the Build Service, or the Contributor group Force Push on the main branch.
