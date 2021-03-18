@@ -1,3 +1,9 @@
+### In this guide
+
+- [General](#general)
+- [GitHub Actions](#github-actions)
+- [Azure Pipelines](#azure-pipelines)
+
 ## General
 
 To enable debug logging for the AzOps module, please add the following configuration item to the `settings.json` within the repository.
