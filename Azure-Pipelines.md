@@ -89,6 +89,14 @@ It is also recommend to allow only `squash` merge types from branches into `main
 
 ![Repo policy](./Media/Pipelines/Merge-Types.png)
 
+---
+
+### Additional information
+
+In its default configuration, Azure DevOps starts the build validation process when a Pull Request is created. To support the same AzOps push scenario, the manual review process (approval) has to be completed before the AzOps - Push pipeline will start. Azure DevOps environments support Approvals and checks which we will be leveraged for the Pull Request flow.
+
+---
+
 ### Scripts
 
 **Variable Creation**
