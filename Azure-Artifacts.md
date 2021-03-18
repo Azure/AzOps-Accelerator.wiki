@@ -1,10 +1,10 @@
-### In this article
+### In this article
 
 - [Prerequistes](#prerequistes)
 
 ---
 
-### Prerequistes
+### Prerequistes
 
 Follow the Getting Started guide for [Azure Pipelines](#./Azure-Pipelines.md)
 
