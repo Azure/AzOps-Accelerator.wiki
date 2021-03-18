@@ -47,7 +47,7 @@ Create two new pipelines, selecting the existing files:
 - .pipelines/pull.yml
 - .pipelines/push.yml
 
-It is a good practice to name these pipelines `AzOps - Pull` and `AzOps - Push` respectively (in both the YAML file, *and* the pipeline itself after you create it).
+It's recommended to name these pipelines `AzOps - Pull` and `AzOps - Push` respectively (in both the YAML file, *and* within the pipeline after you create it).
 
 ![Create the pipelines](./Media/Pipelines/Pipeline-Creation.png)
 
