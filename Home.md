@@ -1,3 +1,3 @@
 Welcome to the AzOps-Accelerator wiki!
 
-**Under development**
+*The wiki is currently under development and subject to change.*
