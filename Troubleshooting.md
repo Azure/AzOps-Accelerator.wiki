@@ -1,5 +1,17 @@
 ## General
 
+To enable debug logging for the AzOps module, please add the following configuration item to the `settings.json` within the repository.
+
+```json
+  
+{
+    "Version": 1,
+    "Static": {
+        "PSFramework.Message.Info.Maximum": 9
+    }
+}
+```
+
 ## GitHub Actions
 
 [Placeholder]
