@@ -1,9 +1,10 @@
+## General
+
 ## GitHub Actions
 
 [Placeholder]
 
-To enable debug logging with the GitHub Actions workflow, follow this [link](https://docs.github.com/en/actions/managing-workflow-runs/enabling-debug-logging)
-
+To enable debug logging within GitHub Actions workflows, please visit the [Product Documentation](https://docs.github.com/en/actions/managing-workflow-runs/enabling-debug-logging)
 
 ---
 
