@@ -7,6 +7,8 @@
 
 ---
 
+## Module
+
 ### Prerequistes
 
 Follow the Getting Started guide for [Azure Pipelines](#./Azure-Pipelines.md)
@@ -36,3 +38,5 @@ Navigate to Azure Artifacts within the project.
 Select the visibility option based upon your organization preference. In the example we're using the project as the scope boundary.
 
 ![Create a new feed](./Media/Feeds/New-Feed.png)
+
+## Workflow
