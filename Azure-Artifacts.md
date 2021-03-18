@@ -10,7 +10,7 @@ Follow the Getting Started guide for [Azure Pipelines](#./Azure-Pipelines.md)
 
 ---
 
-### Move Files
+### Move Files
 
 It's recommended to move the `sync.yml` template from to the root of the `.pipelines` directory.
 
