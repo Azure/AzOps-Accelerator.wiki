@@ -1,6 +1,9 @@
 ### In this article
 
 - [Prerequistes](#prerequistes)
+- [Move the file](#move-the-file)
+- [Configure the pipeline](#configure-the-pipeline)
+- [Configure the feed](#configure-the-feed)
 
 ---
 
@@ -10,13 +13,13 @@ Follow the Getting Started guide for [Azure Pipelines](#./Azure-Pipelines.md)
 
 ---
 
-### Move Files
+### Move the files
 
 It's recommended to move the `sync.yml` template from to the root of the `.pipelines` directory.
 
 ---
 
-### Configure pipeline
+### Configure the pipeline
 
 Create a new pipeline, selecting the existing files:
 
@@ -26,7 +29,7 @@ It's recommended to name the pipeline `AzOps - Sync`.
 
 ---
 
-### Configure feed
+### Configure the feed
 
 Navigate to Azure Artifacts within the project.
 
