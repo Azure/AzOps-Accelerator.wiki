@@ -1,4 +1,4 @@
-### In this article
+### In this guide
 
 - [Create the repository](#create-repository)
 - [Configure the repository](#configure-repository)
