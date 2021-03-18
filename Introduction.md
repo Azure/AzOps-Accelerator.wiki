@@ -1,12 +1,19 @@
+## In this guide
 
+- [Introduction](#introduction)
+- [Discovery](#discovery)
+- [Deployment](#deployment)
+- [Definition of Done](#definition-of-done)
+- [Goal State](#goal-state)
+-
 
 AzOps is rooted in the principle that **Everything in Azure is a resource** and to operate at-scale, it should be managed declaratively to **determine target goal state** of the overall platform.
 
 In that spirit, the AzOps implementation has following three tenets:
 
-![](./Media/Implementation-Scope.png)
+![Overview](./Media/Implementation-Scope.png)
 
-### 1. Git -> Clone -> Azure/Enterprise-Scale
+### Introduction
 
 Provide Git repository for Azure platform configuration.
 
@@ -21,18 +28,18 @@ For the purpose of discovery, following resources are considered within the scop
 
 - Management Group hierarchy and Subscription organization
   - ResourceTypes:
-    - Microsoft.Management/managementGroups
-    - Microsoft.Management/managementGroups/subscriptions
-    - Microsoft.Subscription/subscriptions
+    - *Microsoft.Management/managementGroups*
+    - *Microsoft.Management/managementGroups/subscriptions*
+    - *Microsoft.Subscription/subscriptions*
 - Policy Definition and Policy Assignment for Governance
   - ResourceTypes:
-    - Microsoft.Authorization/policyDefinitions
-    - Microsoft.Authorization/policySetDefinitions
-    - Microsoft.Authorization/policyAssignments
+    - *Microsoft.Authorization/policyDefinitions*
+    - *Microsoft.Authorization/policySetDefinitions*
+    - *Microsoft.Authorization/policyAssignments*
 - Role Definition and Role Assignment
   - ResourceTypes:
-    - Microsoft.Authorization/roleDefinitions
-    - Microsoft.Authorization/roleAssignments
+    - *Microsoft.Authorization/roleDefinitions*
+    - *Microsoft.Authorization/roleAssignments*
 
 We will default to platform schema to represent these configuration in Git. This means calling Azure APIs using PowerShell.
 
@@ -40,13 +47,13 @@ We will default to platform schema to represent these configuration in Git. This
 
 IaC repo will have 100s if not 1000s of configuration artefact tracked and version controlled. Platform developers will be modifying very small subset of these artefact on on-going basis via pull request. As Git represents source of the truth and change, we will leverage Git to determine differential changes in each pull request and trigger subsequent deployment action in Azure only for artefact those are changed instead of triggering full deployment of all.
 
-#### Definition of Done (DoD)
+#### Definition of Done
 
 - Discover current Azure environment "as-is" and have entire Azure platform baseline stored inside Git repo.
 - Deploy  templates to Azure environment using pipeline by committing templates at appropriate scope without providing deployment scripts.
 - Perform platform operations required for Enterprise-Scale but not yet supported inside ARM e.g. Resource Provider Registration, Azure AD Graph Operations etc. These operations should be handled via pipeline in the interim.
 
-### 2. ARM as orchestrator to declare goal state
+### Goal State
 
 Provide tenant level ARM template to build Landing Zone using Enterprise-Scale guidelines.
 
@@ -70,14 +77,14 @@ It is important to note that one of the design principle of the Enterprise-Scale
 - Continuous conformance to ensure all platform level resources are compliant. As platform is aware of the goal state, platform can assist by monitoring and remediating the resources throughout the life cycle of the resource.
 - Platform enables autonomy regardless of the customer's scale point.
 
-#### Definition of Done (DoD)
+#### Definition of Done
 
 - Invoke ARM Template using PowerShell/CLI for tenant level deployment to create Landing Zone in Azure environment.
 - End to end ARM template must allow flexibility to create requisite Management Group and Subscription hierarchy to organize Landing Zones.
 - Template must allow declaring goal state at Tenant, Management Group and Subscriptions scope using policies.
 - "Export" Azure configuration in a manner that can be consumed and "imported" back into platform.
 
-### 3. "Operationalize" Azure environment at scale for day-to-day activities
+### Operational
 
 In production environment, changes are bound to happen. Ideally these changes are made in a structured way, using the principles of Infrastructure-as-code (IaC): A change would be made by adding or updating a resource definition in an Azure DevOps or Github repository and relying on an automated test and release process to effectuate the change. This gives the IT department a fully transparent change history and full roll-back and roll-forward capabilities.
 
@@ -86,7 +93,7 @@ However, manual changes (made for example using the Azure portal) may be unavoid
 - The environment described in source control always reflects the actual state of the Azure Subscriptions.
 - Changes made manually are not inadvertently rolled back by the next automated deployment of a resource
 
-#### Definition of Done (DoD)
+#### Definition of Done
 
 - Changes made OOB (only for Platform resources) enlisted in Section #1 are tracked in Git.
 - Configuration Drifts should surface just like any other pull request for repo owners to determine based on repo level policy whether to roll-back or roll-forward changes - interactively (with human intervention) or automatically.
