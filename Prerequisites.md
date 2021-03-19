@@ -1,5 +1,3 @@
-
-
 ## Requirements
 
 - [AzureAD Module](https://www.powershellgallery.com/packages/AzureAD)
