@@ -24,8 +24,6 @@ There is no need to include all branches as all latest stable changes reside wit
 
 ![Configure the repository](./Media/Actions/Repository-Configuration.png)
 
----
-
 #### Configure the repository
 
 Navigate to *settings* on the newly created repository, select the *Secrets* section.
