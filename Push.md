@@ -2,9 +2,9 @@ Overview of the process which the Push workflow runs
 
 ---
 
-### Workflow
+## Workflow
 
-##### Pre
+### Pre
 
 * **Checkout**  
   This stage checkouts out the repository source code from the Source Control Platform to the CI/CD runner.
@@ -21,7 +21,7 @@ Overview of the process which the Push workflow runs
 * **Issue**  
   If changes are detected within the Git Diff then halt the workflow and write warning message to Pull Request.
 
-##### Push
+### Push
 
 * **Checkout**  
 This stage checkouts out the repository source code from the Source Control Platform to the CI/CD runner.
@@ -38,7 +38,7 @@ Validate if there have been any changes within Azure Resource Manager and the Gi
 * **Deploy**  
 Push the new template changes to Azure Resource Manager
 
-##### Post
+### Post
 
 * **Checkout**  
   This stage checkouts out the repository source code from the Source Control Platform to the CI/CD runner.
