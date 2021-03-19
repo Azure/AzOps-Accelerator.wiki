@@ -7,7 +7,7 @@ This stage checkouts out the repository source code from the Source Control Plat
 **Configure** - _Setup Git global configs_
 Setup the local git command line tools to allow to commit and push changes back to the repository.
 
-**Checkout** - _Switch to Git automated branch_
+**Checkout** - -Checkout the automated branch_
 Switch branches from the main branch to a newly created automated branch.
 
 **Dependencies** - _Install required PowerShell modules_
