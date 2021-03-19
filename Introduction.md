@@ -6,6 +6,8 @@
 - [Goal State](#goal-state)
 - [Operationalize](#operationalize)
 
+---
+
 AzOps is rooted in the principle that **Everything in Azure is a resource** and to operate at-scale, it should be managed declaratively to **determine target goal state** of the overall platform.
 
 In that spirit, the AzOps implementation has following three tenets:
