@@ -54,3 +54,7 @@ gh secret set 'ARM_SUBSCRIPTION_ID' -b "<Secret>"
 gh secret set 'ARM_CLIENT_ID' -b "<Secret>"
 gh secret set 'ARM_CLIENT_SECRET' -b "<Secret>"
 ```
+
+```bash
+gh api -X POST /repos/:owner/:repo/dispatches -f event_type='Enterprise-Scale Deployment'
+```
