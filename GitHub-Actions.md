@@ -41,6 +41,10 @@ Select the *Options* sections, untick *Merge commits* and *Rebase merging*.
 ### Commands
 
 ```bash
+az ad sp create-for-rbac --name "AzOps" --role owner --scope /
+```
+
+```bash
 gh repo create '<Name>' --template azure/azops-accelerator --private --confirm
 ```
 
