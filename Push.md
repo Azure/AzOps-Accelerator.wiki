@@ -1,16 +1,18 @@
 
 Overview of the jobs and steps which the Push tasks run through:
 
-## Settings:
+### Settings
 
 Strict Mode - 
 Auto Merge - 
 
-## Workflow:
+---
 
-### Jobs
+### Workflow
 
-Pre:
+#### Jobs
+
+##### Pre
 
 **Checkout** - _Pull repository source_
 This stage checkouts out the repository source code from the Source Control Platform to the CI/CD runner.
@@ -28,7 +30,7 @@ Generate a local file system structure of the Azure Resource Manager hierarchy w
 **Issue** - _Write issue and stop workflow_
 If changes are detected within the Git Diff then halt the workflow and write warning message to Pull Request.
 
-Push:
+##### Push
 
 **Checkout** - _Pull repository source_
 This stage checkouts out the repository source code from the Source Control Platform to the CI/CD runner.
@@ -45,7 +47,7 @@ Validate if there have been any changes within Azure Resource Manager and the Gi
 **Deploy** - Push the changes
 Push the new template changes to Azure Resource Manager
 
-Post: 
+##### Post
 
 **Checkout** - _Pull repository source_
 This stage checkouts out the repository source code from the Source Control Platform to the CI/CD runner.
