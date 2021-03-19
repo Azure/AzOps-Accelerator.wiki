@@ -11,9 +11,9 @@
 
 ---
 
-## Manual
+### Portal
 
-### Create project
+#### Create project
 
 Browse to [Azure DevOps](https://dev.azure.com), authenticate to the organisation and create a new _Private_ or _Enterprise_ project.
 
@@ -21,9 +21,7 @@ Ensure that the Version Control is selected with *Git*
 
 ![Create the project](./Media/Pipelines/Project-Creation.png)
 
----
-
-### Import repository
+#### Import repository
 
 Within the newly created project, import the template repository from GitHub.
 
@@ -33,17 +31,13 @@ Provide the Clone URL of the AzOps Accelerator repository.
 
 Additional documentation can be found [here](https://docs.microsoft.com/azure/devops/repos/git/import-git-repository).
 
----
-
-### Remove actions directory
+#### Remove actions directory
 
 As this deployment will be configured for Azure Pipelines it is safe to delete the `.github` folder.
 
 ![Actions](./Media/Pipelines/Delete-Actions.png)
 
----
-
-### Configure pipelines
+#### Configure pipelines
 
 Create two new pipelines, selecting the existing files:
 
@@ -64,9 +58,7 @@ These variables will used to authenticate with Azure.
 
 Please see the [scripts](#scripts) section for ways to implement the variables with Azure CLI.
 
----
-
-### Configure permissions
+#### Configure permissions
 
 The build service account must have the following permissions on the repository:
 
@@ -80,9 +72,7 @@ Select the *[Project] Build Service ([Organization])* account, and configure the
 
 ![Configure the Repository Permissions](./Media/Pipelines/Repository-Permissions.png)
 
----
-
-### Configure branch policies
+#### Configure branch policies
 
 In order for the `AzOps - Push` pipeline to run, set the repository `main` branch to [require build verification](https://docs.microsoft.com/azure/devops/repos/git/branch-policies) using most of default settings, but do define a path filter `/azops/*`.
 
@@ -92,9 +82,7 @@ It is also recommend to allow only `squash` merge types from branches into `main
 
 ![Repo policy](./Media/Pipelines/Merge-Types.png)
 
----
-
-### Additional information
+#### Additional information
 
 In its default configuration, Azure DevOps starts the build validation process when a Pull Request is created. To support the same AzOps push scenario, the manual review process (approval) has to be completed before the AzOps - Push pipeline will start. Azure DevOps environments support Approvals and checks which we will be leveraged for the Pull Request flow.
 
