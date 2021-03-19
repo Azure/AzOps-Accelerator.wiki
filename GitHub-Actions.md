@@ -1,6 +1,6 @@
 ### In this guide
 
-- [Porta](#portal)
+- [Portal](#portal)
   - [Create the repository](#create-repository)
   - [Configure the repository](#configure-repository)
   - [Useful snippets](#snippets)
