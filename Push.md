@@ -3,8 +3,11 @@ Overview of the jobs and steps which the Push tasks run through:
 
 ### Settings
 
-Strict Mode - 
-Auto Merge - 
+**Strict Mode**
+Enable strict mode when pre consistency checking is required on the repository. When disabled the pre steps will be skipped.
+
+**Auto Merge**
+When auto merge is enabled, after the deployment is completed, the new state will be pushed to the head branch and the proposed pull request will be merged directly into the base branch.
 
 ---
 
