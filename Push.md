@@ -1,4 +1,4 @@
-Overview of the process which the Push workflow runs
+Overview of the process which the Push workflow operates
 
 ---
 
