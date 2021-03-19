@@ -83,7 +83,7 @@ It is important to note that one of the design principle of the Enterprise-Scale
 - Template must allow declaring goal state at Tenant, Management Group and Subscriptions scope using policies.
 - "Export" Azure configuration in a manner that can be consumed and "imported" back into platform.
 
-### Operational
+### Operationalize
 
 In production environment, changes are bound to happen. Ideally these changes are made in a structured way, using the principles of Infrastructure-as-code (IaC): A change would be made by adding or updating a resource definition in an Azure DevOps or Github repository and relying on an automated test and release process to effectuate the change. This gives the IT department a fully transparent change history and full roll-back and roll-forward capabilities.
 
