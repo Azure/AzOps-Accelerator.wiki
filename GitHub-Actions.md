@@ -2,6 +2,7 @@
 
 - [Create the repository](#create-repository)
 - [Configure the repository](#configure-repository)
+- [Quick-start scripts](#scripts)
 
 ---
 
@@ -32,3 +33,14 @@ Create the following repository secrets:
 Select the *Options* sections, untick *Merge commits* and *Rebase merging*.
 
 ![Configure the merge types](./Media/Actions/Merge-Types.png)
+
+---
+
+### Scripts
+
+```bash
+gh secret set 'ARM_TENANT_ID' -b ""
+gh secret set 'ARM_SUBSCRIPTION_ID' -b ""
+gh secret set 'ARM_CLIENT_ID' -b ""
+gh secret set 'ARM_CLIENT_SECRET' -b ""
+```
