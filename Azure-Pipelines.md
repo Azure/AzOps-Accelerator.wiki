@@ -6,7 +6,7 @@
 - [Configure the pipelines](#configure-pipelines)
 - [Configure the permissions](#configure-permissions)
 - [Configure the branch polices](#configure-branch-policies)
-- [Quick-start Scripts](#scripts)
+- [Quick-start scripts](#scripts)
 
 ---
 
@@ -101,9 +101,9 @@ In its default configuration, Azure DevOps starts the build validation process w
 
 **Variable Creation**
 
-```azurecli
-# Pipeline - Pull
+#### Pipeline - Pull
 
+```bash
 az pipelines variable create \
     --name 'ARM_TENANT_ID' \
     --project '<ProjectName>' \
@@ -131,9 +131,11 @@ az pipelines variable create \
     --pipeline-name 'AzOps - Pull' \
     --secret true \
     --value ''
+```
 
-# Pipeline - Push
+##### Pipeline - Push
 
+```bash
 az pipelines variable create \
     --name 'ARM_TENANT_ID' \
     --project '<ProjectName>' \
