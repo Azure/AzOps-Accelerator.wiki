@@ -1,12 +1,16 @@
 ### In this guide
 
-- [Create the repository](#create-repository)
-- [Configure the repository](#configure-repository)
-- [Useful snippets](#snippets)
+- [Porta](#portal)
+  - [Create the repository](#create-repository)
+  - [Configure the repository](#configure-repository)
+  - [Useful snippets](#snippets)
+- [Commands](#commands)
 
 ---
 
-### Create repository
+### Portal
+
+#### Create repository
 
 Browse to the [AzOps Accelerator](https://github.com/azure/azops-accelerator), and select *Use this template*
 
@@ -22,7 +26,7 @@ There is no need to include all branches as all latest stable changes reside wit
 
 ---
 
-### Configure the repository
+#### Configure the repository
 
 Navigate to *settings* on the newly created repository, select the *Secrets* section.
 
@@ -36,7 +40,7 @@ Select the *Options* sections, untick *Merge commits* and *Rebase merging*.
 
 ---
 
-### Snippets
+### Commands
 
 ```bash
 gh secret set 'ARM_TENANT_ID' -b ""
