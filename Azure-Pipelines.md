@@ -1,4 +1,4 @@
-### In this article
+### In this guide
 
 - [Create the project](#create-project)
 - [Import the repository](#import-repository)
