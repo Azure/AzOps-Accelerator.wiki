@@ -1,4 +1,4 @@
-### In this article
+### In this guide
 
 - [Prerequistes](#prerequistes)
 - [Move the file](#move-the-file)
