@@ -15,10 +15,10 @@ When auto merge is enabled, after the deployment is completed, the new state wil
 
 ##### Pre
 
-* **Checkout**  
+  **Checkout**  
   This stage checkouts out the repository source code from the Source Control Platform to the CI/CD runner.
 
-* **Dependencies**  
+  **Dependencies**  
   Download and install AzOps (Pre-release), Az.Accounts, Az.Billing, Az.Resources and PSFramework modules.
 
 * **Connect**  
