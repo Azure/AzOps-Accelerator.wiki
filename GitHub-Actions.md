@@ -2,7 +2,7 @@
 
 - [Create the repository](#create-repository)
 - [Configure the repository](#configure-repository)
-- [Quick-start scripts](#scripts)
+- [Useful snippets](#snippets)
 
 ---
 
@@ -36,7 +36,7 @@ Select the *Options* sections, untick *Merge commits* and *Rebase merging*.
 
 ---
 
-### Scripts
+### Snippets
 
 ```bash
 gh secret set 'ARM_TENANT_ID' -b ""
