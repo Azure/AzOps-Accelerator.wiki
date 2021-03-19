@@ -1,14 +1,17 @@
 ### In this guide
 
-- [Create the project](#create-project)
-- [Import the repository](#import-repository)
-- [Remove actions directory](#remove-actions-directory)
-- [Configure the pipelines](#configure-pipelines)
-- [Configure the permissions](#configure-permissions)
-- [Configure the branch polices](#configure-branch-policies)
-- [Quick-start scripts](#scripts)
+- [Portal](#portal)
+  - [Create the project](#create-project)
+  - [Import the repository](#import-repository)
+  - [Remove actions directory](#remove-actions-directory)
+  - [Configure the pipelines](#configure-pipelines)
+  - [Configure the permissions](#configure-permissions)
+  - [Configure the branch polices](#configure-branch-policies)
+- [Commands](#commands)
 
 ---
+
+## Manual
 
 ### Create project
 
@@ -97,11 +100,9 @@ In its default configuration, Azure DevOps starts the build validation process w
 
 ---
 
-### Scripts
+## Commands
 
-**Variable Creation**
-
-#### Pipeline - Pull
+Pipeline - Pull
 
 ```bash
 az pipelines variable create \
@@ -133,7 +134,7 @@ az pipelines variable create \
     --value ''
 ```
 
-##### Pipeline - Push
+Pipeline - Push
 
 ```bash
 az pipelines variable create \
