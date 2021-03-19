@@ -14,57 +14,56 @@ Auto Merge -
 
 ##### Pre
 
-**Checkout** - _Pull repository source_
+**Checkout**  
 This stage checkouts out the repository source code from the Source Control Platform to the CI/CD runner.
 
-**Dependencies** - _Install required PowerShell modules_
-Download and install Pre-release version of the AzOps module.
-Download and install Az.Accounts, Az.Billing, Az.Resources and PSFramework modules.
+**Dependencies**  
+Download and install AzOps (Pre-release), Az.Accounts, Az.Billing, Az.Resources and PSFramework modules.
 
-**Connect** - _Authenticate Azure PowerShell session_
+**Connect**  
 Authenticate the PowerShell session on the runner via Service Principal.
 
-**Initialize** - _Generate local state_
+**Initialize**  
 Generate a local file system structure of the Azure Resource Manager hierarchy within the runner.
 
-**Issue** - _Write issue and stop workflow_
+**Issue**  
 If changes are detected within the Git Diff then halt the workflow and write warning message to Pull Request.
 
 ##### Push
 
-**Checkout** - _Pull repository source_
+**Checkout**  
 This stage checkouts out the repository source code from the Source Control Platform to the CI/CD runner.
 
-**Dependencies** - _Install required PowerShell modules_
+**Dependencies**  
 Download and install AzOps (Pre-release), Az.Accounts, Az.Billing, Az.Resources and PSFramework modules.
 
-**Connect** - _Authenticate Azure PowerShell session_
+**Connect**  
 Authenticate the PowerShell session on the runner via Service Principal.
 
-**Diff** - _Check for changes_
+**Diff**  
 Validate if there have been any changes within Azure Resource Manager and the Git representation of the hierarchy.
 
-**Deploy** - Push the changes
+**Deploy**  
 Push the new template changes to Azure Resource Manager
 
 ##### Post
 
-**Checkout** - _Pull repository source_
+**Checkout**  
 This stage checkouts out the repository source code from the Source Control Platform to the CI/CD runner.
 
-**Configure** - _Setup Git global configs_
+**Configure**  
 Setup the local git command line tools to allow to commit and push changes back to the repository.
 
-**Switch** - _Switch to Git automated branch_
+**Switch**  
 Switch branches from the main branch to a newly created automated branch.
 
-**Dependencies** - _Install required PowerShell modules_
+**Dependencies**  
 Download and install AzOps (Pre-release), Az.Accounts, Az.Billing, Az.Resources and PSFramework modules.
 
-**Connect** - _Authenticate Azure PowerShell session_
+**Connect**  
 Authenticate the PowerShell session on the runner via Service Principal.
 
-**Initialize** - _Generate local state_
+**Initialize**  
 Generate a local file system structure of the Azure Resource Manager hierarchy within the runner.
 
 **Add**  
