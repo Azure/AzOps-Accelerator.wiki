@@ -41,8 +41,12 @@ Select the *Options* sections, untick *Merge commits* and *Rebase merging*.
 ### Commands
 
 ```bash
-gh secret set 'ARM_TENANT_ID' -b ""
-gh secret set 'ARM_SUBSCRIPTION_ID' -b ""
-gh secret set 'ARM_CLIENT_ID' -b ""
-gh secret set 'ARM_CLIENT_SECRET' -b ""
+gh repo create '<Name>' --template azure/azops-accelerator --private --confirm
+```
+
+```bash
+gh secret set 'ARM_TENANT_ID' -b "<Secret>"
+gh secret set 'ARM_SUBSCRIPTION_ID' -b "<Secret>"
+gh secret set 'ARM_CLIENT_ID' -b "<Secret>"
+gh secret set 'ARM_CLIENT_SECRET' -b "<Secret>"
 ```
