@@ -1,35 +1,37 @@
 
 The stages of which the Pull tasks executes:
 
-**Checkout**  
-This stage checkouts out the repository source code from the Source Control Platform to the CI/CD runner.
+### Workflow
 
-**Configure**  
-Setup the local git command line tools to allow to commit and push changes back to the repository.
+* **Checkout**  
+  This stage checkouts out the repository source code from the Source Control Platform to the CI/CD runner.
 
-**Checkout**  
-Switch branches from the main branch to a newly created automated branch.
+* **Configure**  
+  Setup the local git command line tools to allow to commit and push changes back to the repository.
 
-**Dependencies**  
-Download and install AzOps, Az.Accounts, Az.Billing, Az.Resources and PSFramework modules.
+* **Checkout**  
+  Switch branches from the main branch to a newly created automated branch.
 
-**Connect**  
-Authenticate the PowerShell session on the runner via Service Principal.
+* **Dependencies**  
+  Download and install AzOps, Az.Accounts, Az.Billing, Az.Resources and PSFramework modules.
 
-**Initialize**  
-Generate a local file system structure of the Azure Resource Manager hierarchy within the runner.
+* **Connect**  
+  Authenticate the PowerShell session on the runner via Service Principal.
 
-**Status**  
-Validate if there have been any changes within Azure Resource Manager and the Git representation of the hierarchy.
+* **Initialize**  
+  Generate a local file system structure of the Azure Resource Manager hierarchy within the runner.
 
-**Add**  
-If the previous step is true, add the file changes into the index ready for commit.
+* **Status**  
+  Validate if there have been any changes within Azure Resource Manager and the Git representation of the hierarchy.
 
-**Commit**  
-Make a note of the changes within the index for the git log.
+* **Add**  
+  If the previous step is true, add the file changes into the index ready for commit.
 
-**Push**  
-Push the newly committed changes from the local automated branch to a new remote automated branch.
+* **Commit**  
+  Make a note of the changes within the index for the git log.
 
-**Merge**  
-Create a pull request from the remote automated branch and merge it straight into main if permitted.
+* **Push**  
+  Push the newly committed changes from the local automated branch to a new remote automated branch.
+
+* **Merge**  
+  Create a pull request from the remote automated branch and merge it straight into main if permitted.
