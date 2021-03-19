@@ -24,19 +24,19 @@ Overview of the process which the Push workflow runs
 ### Push
 
 * **Checkout**  
-This stage checkouts out the repository source code from the Source Control Platform to the CI/CD runner.
+  This stage checkouts out the repository source code from the Source Control Platform to the CI/CD runner.
 
 * **Dependencies**  
-Download and install AzOps (Pre-release), Az.Accounts, Az.Billing, Az.Resources and PSFramework modules.
+  Download and install AzOps (*Pre-release*), Az.Accounts, Az.Billing, Az.Resources and PSFramework modules.
 
 * **Connect**  
-Authenticate the PowerShell session on the runner via Service Principal.
+  Authenticate the PowerShell session on the runner via Service Principal.
 
 * **Diff**  
-Validate if there have been any changes within Azure Resource Manager and the Git representation of the hierarchy.
+  Validate if there have been any changes within Azure Resource Manager and the Git representation of the hierarchy.
 
 * **Deploy**  
-Push the new template changes to Azure Resource Manager
+  Push the new template changes to Azure Resource Manager
 
 ### Post
 
@@ -50,7 +50,7 @@ Push the new template changes to Azure Resource Manager
   Switch branches from the main branch to a newly created automated branch.
 
 * **Dependencies**  
-  Download and install AzOps (Pre-release), Az.Accounts, Az.Billing, Az.Resources and PSFramework modules.
+  Download and install AzOps (*Pre-release*), Az.Accounts, Az.Billing, Az.Resources and PSFramework modules.
 
 * **Connect**  
   Authenticate the PowerShell session on the runner via Service Principal.
