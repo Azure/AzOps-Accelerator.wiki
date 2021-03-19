@@ -1,5 +1,6 @@
+Overview of the process which the Pull workflow operates
 
-The stages of which the Pull tasks executes:
+---
 
 ### Workflow
 
