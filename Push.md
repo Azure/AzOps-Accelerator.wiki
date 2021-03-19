@@ -10,7 +10,7 @@ Overview of the process which the Push workflow runs
   This stage checkouts out the repository source code from the Source Control Platform to the CI/CD runner.
 
 * **Dependencies**  
-  Download and install AzOps (Pre-release), Az.Accounts, Az.Billing, Az.Resources and PSFramework modules.
+  Download and install AzOps (*Pre-release*), Az.Accounts, Az.Billing, Az.Resources and PSFramework modules.
 
 * **Connect**  
   Authenticate the PowerShell session on the runner via Service Principal.
