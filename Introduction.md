@@ -3,8 +3,8 @@
 - [Introduction](#introduction)
 - [Discovery](#discovery)
 - [Deployment](#deployment)
-- [Definition of Done](#definition-of-done)
 - [Goal State](#goal-state)
+- [Operationalize](#operationalize)
 
 AzOps is rooted in the principle that **Everything in Azure is a resource** and to operate at-scale, it should be managed declaratively to **determine target goal state** of the overall platform.
 
@@ -18,7 +18,7 @@ Provide Git repository for Azure platform configuration.
 
 Git -> Clone or Git -> Fork (preferred) metaphor references to the fact that this repo will provide everything that must be true for Enterprise-Scale - that customers can leverage as-is in their own environment.
 
-#### Discovery
+### Discovery
 
 Before starting the Enterprise-Scale journey, it is important for customers to discover existing configuration in Azure that can serve as platform baseline. Consequence of not discovering existing environment will be no reference point to rollback or roll-forward after deployment.
 Discovery is also important for organizations, who are starting their DevOps and Infrastructure-as-code (IaC) journey, as this can provide crucial on-ramp path to allow transitioning without starting all-over.
@@ -42,7 +42,7 @@ For the purpose of discovery, following resources are considered within the scop
 
 We will default to platform schema to represent these configuration in Git. This means calling Azure APIs using PowerShell.
 
-#### Deployment
+### Deployment
 
 IaC repo will have 100s if not 1000s of configuration artefact tracked and version controlled. Platform developers will be modifying very small subset of these artefact on on-going basis via pull request. As Git represents source of the truth and change, we will leverage Git to determine differential changes in each pull request and trigger subsequent deployment action in Azure only for artefact those are changed instead of triggering full deployment of all.
 
