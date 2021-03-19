@@ -13,8 +13,6 @@ When auto merge is enabled, after the deployment is completed, the new state wil
 
 ### Workflow
 
-#### Jobs
-
 ##### Pre
 
 * **Checkout**  
