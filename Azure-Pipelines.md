@@ -13,7 +13,14 @@
 
 ## Commands
 
-Pipeline - Pull
+Defaults
+
+```bash
+az devops configure \
+    --defaults 'organization=https://dev.azure.com/<Name>' 'project=<Name>'
+```
+
+Variables
 
 ```bash
 az pipelines variable create \
@@ -28,8 +35,6 @@ az pipelines variable create \
 az pipelines variable create \
     --name 'ARM_CLIENT_SECRET' --pipeline-name 'AzOps - Pull' --secret true --value ''
 ```
-
-Pipeline - Push
 
 ```bash
     az pipelines variable create \
