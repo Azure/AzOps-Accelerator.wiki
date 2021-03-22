@@ -3,7 +3,6 @@
 - [Portal](#portal)
   - [Create the repository](#create-the-repository)
   - [Configure the secrets](#configure-the-secrets)
-  - [Useful snippets](#snippets)
 - [Commands](#commands)
 
 ---
