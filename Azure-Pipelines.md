@@ -74,6 +74,8 @@ az pipelines variable create \
     --name 'ARM_CLIENT_SECRET' --pipeline-name 'AzOps - Push' --secret true --value '(replace)'
 ```
 
+---
+
 ### Portal
 
 #### Create project
