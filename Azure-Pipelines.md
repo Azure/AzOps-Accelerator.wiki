@@ -13,11 +13,36 @@
 
 ## Commands
 
+Pipeline - Pull
+
 ```bash
-az pipelines variable create --name 'ARM_TENANT_ID' --pipeline-name 'AzOps - Pull' --secret false --value ''
-az pipelines variable create --name 'ARM_SUBSCRIPTION_ID' --pipeline-name 'AzOps - Pull' --secret false --value ''
-az pipelines variable create --name 'ARM_CLIENT_ID' --pipeline-name 'AzOps - Pull' --secret false --value ''
-az pipelines variable create --name 'ARM_CLIENT_SECRET' --pipeline-name 'AzOps - Pull' --secret true --value ''
+az pipelines variable create \
+    --name 'ARM_TENANT_ID' --pipeline-name 'AzOps - Pull' --secret false --value ''
+
+az pipelines variable create \
+    --name 'ARM_SUBSCRIPTION_ID' --pipeline-name 'AzOps - Pull' --secret false --value ''
+
+az pipelines variable create \
+    --name 'ARM_CLIENT_ID' --pipeline-name 'AzOps - Pull' --secret false --value ''
+
+az pipelines variable create \
+    --name 'ARM_CLIENT_SECRET' --pipeline-name 'AzOps - Pull' --secret true --value ''
+```
+
+Pipeline - Push
+
+```bash
+    az pipelines variable create \
+    --name 'ARM_TENANT_ID' --pipeline-name 'AzOps - Push' --secret false --value ''
+
+az pipelines variable create \
+    --name 'ARM_SUBSCRIPTION_ID' --pipeline-name 'AzOps - Push' --secret false --value ''
+
+az pipelines variable create \
+    --name 'ARM_CLIENT_ID' --pipeline-name 'AzOps - Push' --secret false --value ''
+
+az pipelines variable create \
+    --name 'ARM_CLIENT_SECRET' --pipeline-name 'AzOps - Push' --secret true --value ''
 ```
 
 ### Portal
