@@ -13,7 +13,7 @@
 
 ## Commands
 
-> Before running the following commands, the <replace> values need to be updated.
+> Before running the following commands, the '<replace>' values need to be updated.
 
 Project
 
