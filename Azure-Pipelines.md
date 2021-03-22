@@ -11,7 +11,7 @@
 
 ---
 
-## Commands [Azure CLI](https://docs.microsoft.com/en-us/cli/azure/)
+## Commands - Azure CLI
 
 > Before running the following commands, the '(replace)' values need to be updated.
 
