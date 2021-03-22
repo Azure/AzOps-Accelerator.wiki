@@ -2,7 +2,7 @@
 
 - [Portal](#portal)
   - [Create the repository](#create-repository)
-  - [Configure the repository](#configure-repository)
+  - [Configure the secrets](#configure-secrets)
   - [Useful snippets](#snippets)
 - [Commands](#commands)
 
@@ -24,7 +24,7 @@ There is no need to include all branches as all latest stable changes reside wit
 
 ![Configure the repository](./Media/Actions/Repository-Configuration.png)
 
-#### Configure the repository
+#### Configure the secrets
 
 Navigate to *settings* on the newly created repository, select the *Secrets* section.
 
