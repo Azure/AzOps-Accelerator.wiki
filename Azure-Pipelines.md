@@ -22,21 +22,21 @@ az devops project create \
     --name '(replace)' --organization '(replace)'
 ```
 
-Defaults - Set the defaults for the local Azure Cli shell
+Defaults - _Set the defaults for the local Azure Cli shell_
 
 ```bash
 az devops configure \
     --defaults 'organization=https://dev.azure.com/(replace)' 'project=(replace)'
 ```
 
-Import - Create a new repository from the upstream template repository
+Import - _Create a new repository from the upstream template repository_
 
 ```bash
 az repos import create \
     --git-url https://github.com/Azure/AzOps-Accelerator.git --repository '(replace)'
 ```
 
-Pipelines - Create two new pipelines from existing YAML manifests
+Pipelines - _Create two new pipelines from existing YAML manifests_
 
 ```bash
 az pipelines create \
@@ -46,7 +46,7 @@ az pipelines create \
     --name 'AzOps - Push' --branch main --repository '(replace)' --repository-type tfsgit --yaml-path .pipelines/push.yml
 ```
 
-Variables - Add secrets for authenticating pipelines with Azure Resource Manager
+Variables - _Add secrets for authenticating pipelines with Azure Resource Manager_
 
 ```bash
 az pipelines variable create \
