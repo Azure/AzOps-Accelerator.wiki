@@ -15,28 +15,28 @@
 
 > Before running the following commands, the '(replace)' values need to be updated.
 
-Project
+Project - Create the new project within a specific organization
 
 ```bash
 az devops project create \
     --name '(replace)' --organization '(replace)'
 ```
 
-Defaults
+Defaults - Set the defaults for the local Azure Cli shell
 
 ```bash
 az devops configure \
     --defaults 'organization=https://dev.azure.com/(replace)' 'project=(replace)'
 ```
 
-Import
+Import - Create a new repository from the upstream template repository
 
 ```bash
 az repos import create \
     --git-url https://github.com/Azure/AzOps-Accelerator.git --repository '(replace)'
 ```
 
-Pipelines
+Pipelines - Create two new pipelines from existing YAML manifests
 
 ```bash
 az pipelines create \
@@ -46,7 +46,7 @@ az pipelines create \
     --name 'AzOps - Push' --branch main --repository '(replace)' --repository-type tfsgit --yaml-path .pipelines/push.yml
 ```
 
-Variables
+Variables - Add secrets for authenticating pipelines with Azure Resource Manager
 
 ```bash
 az pipelines variable create \
