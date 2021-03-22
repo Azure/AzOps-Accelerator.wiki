@@ -29,7 +29,7 @@ Defaults - _Set the defaults for the local Azure Cli shell_
 
 ```bash
 az devops configure \
-    --defaults 'organization=https://dev.azure.com/(replace)' 'project=(replace)'
+    --defaults organization=https://dev.azure.com/'(replace)' project='(replace)'
 ```
 
 Import - _Create a new repository from the upstream template repository_
