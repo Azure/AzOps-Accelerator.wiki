@@ -20,6 +20,30 @@ az devops configure \
     --defaults 'organization=https://dev.azure.com/<Name>' 'project=<Name>'
 ```
 
+Project
+
+```bash
+az devops project create \
+    --name Example
+```
+
+Import
+
+```bash
+az repos import create \
+    --git-url https://github.com/Azure/AzOps-Accelerator.git --repository Example
+```
+
+Pipelines
+
+```bash
+az pipelines create \
+    --name 'AzOps - Pull' --branch main --repository Example --repository-type tfsgit --yaml-path .pipelines/pull.yml
+
+az pipelines create \
+ --name 'AzOps - Push' --branch main --repository Example --repository-type tfsgit --yaml-path .pipelines/push.yml
+```
+
 Variables
 
 ```bash
