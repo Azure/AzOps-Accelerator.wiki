@@ -13,35 +13,37 @@
 
 ## Commands
 
-Defaults
-
-```bash
-az devops configure \
-    --defaults 'organization=https://dev.azure.com/<Name>' 'project=<Name>'
-```
+> Before running the following commands, the <replace> values need to be updated.
 
 Project
 
 ```bash
 az devops project create \
-    --name Example
+    --name '<replace>' --organization '<replace>'
+```
+
+Defaults
+
+```bash
+az devops configure \
+    --defaults 'organization=https://dev.azure.com/<replace>' 'project=<replace>'
 ```
 
 Import
 
 ```bash
 az repos import create \
-    --git-url https://github.com/Azure/AzOps-Accelerator.git --repository Example
+    --git-url https://github.com/Azure/AzOps-Accelerator.git --repository '<replace>'
 ```
 
 Pipelines
 
 ```bash
 az pipelines create \
-    --name 'AzOps - Pull' --branch main --repository Example --repository-type tfsgit --yaml-path .pipelines/pull.yml
+    --name 'AzOps - Pull' --branch main --repository '<replace>' --repository-type tfsgit --yaml-path .pipelines/pull.yml
 
 az pipelines create \
-    --name 'AzOps - Push' --branch main --repository Example --repository-type tfsgit --yaml-path .pipelines/push.yml
+    --name 'AzOps - Push' --branch main --repository '<replace>' --repository-type tfsgit --yaml-path .pipelines/push.yml
 ```
 
 Variables
@@ -58,9 +60,7 @@ az pipelines variable create \
 
 az pipelines variable create \
     --name 'ARM_CLIENT_SECRET' --pipeline-name 'AzOps - Pull' --secret true --value ''
-```
 
-```bash
     az pipelines variable create \
     --name 'ARM_TENANT_ID' --pipeline-name 'AzOps - Push' --secret false --value ''
 
