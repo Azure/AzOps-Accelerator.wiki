@@ -15,7 +15,7 @@
 
 > Before running the following commands, the '(replace)' values need to be updated.
 
-Project - Create the new project within a specific organization
+Project - _Create the new project within a specific organization_
 
 ```bash
 az devops project create \
