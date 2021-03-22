@@ -1,5 +1,6 @@
 ### In this guide
 
+- [Commands](#commands)
 - [Portal](#portal)
   - [Create the project](#create-project)
   - [Import the repository](#import-repository)
@@ -7,9 +8,17 @@
   - [Configure the pipelines](#configure-pipelines)
   - [Configure the permissions](#configure-permissions)
   - [Configure the branch polices](#configure-branch-policies)
-- [Commands](#commands)
 
 ---
+
+## Commands
+
+```bash
+az pipelines variable create --name 'ARM_TENANT_ID' --pipeline-name 'AzOps - Pull' --secret false --value ''
+az pipelines variable create --name 'ARM_SUBSCRIPTION_ID' --pipeline-name 'AzOps - Pull' --secret false --value ''
+az pipelines variable create --name 'ARM_CLIENT_ID' --pipeline-name 'AzOps - Pull' --secret false --value ''
+az pipelines variable create --name 'ARM_CLIENT_SECRET' --pipeline-name 'AzOps - Pull' --secret true --value ''
+```
 
 ### Portal
 
@@ -85,71 +94,3 @@ It is also recommend to allow only `squash` merge types from branches into `main
 #### Additional information
 
 In its default configuration, Azure DevOps starts the build validation process when a Pull Request is created. To support the same AzOps push scenario, the manual review process (approval) has to be completed before the AzOps - Push pipeline will start. Azure DevOps environments support Approvals and checks which we will be leveraged for the Pull Request flow.
-
----
-
-## Commands
-
-Pipeline - Pull
-
-```bash
-az pipelines variable create \
-    --name 'ARM_TENANT_ID' \
-    --project '<ProjectName>' \
-    --pipeline-name 'AzOps - Pull' \
-    --secret false \
-    --value ''
-
-az pipelines variable create \
-    --name 'ARM_SUBSCRIPTION_ID' \
-    --project '<ProjectName>' \
-    --pipeline-name 'AzOps - Pull' \
-    --secret false \
-    --value ''
-
-az pipelines variable create \
-    --name 'ARM_CLIENT_ID' \
-    --project '<ProjectName>' \
-    --pipeline-name 'AzOps - Pull' \
-    --secret false \
-    --value ''
-
-az pipelines variable create \
-    --name 'ARM_CLIENT_SECRET' \
-    --project '<ProjectName>' \
-    --pipeline-name 'AzOps - Pull' \
-    --secret true \
-    --value ''
-```
-
-Pipeline - Push
-
-```bash
-az pipelines variable create \
-    --name 'ARM_TENANT_ID' \
-    --project '<ProjectName>' \
-    --pipeline-name 'AzOps - Push' \
-    --secret false \
-    --value ''
-
-az pipelines variable create \
-    --name 'ARM_SUBSCRIPTION_ID' \
-    --project '<ProjectName>' \
-    --pipeline-name 'AzOps - Push' \
-    --secret false \
-    --value ''
-
-az pipelines variable create \
-    --name 'ARM_CLIENT_ID' \
-    --project '<ProjectName>' \
-    --pipeline-name 'AzOps - Push' \
-    --secret false \
-    --value ''
-
-az pipelines variable create \
-    --name 'ARM_CLIENT_SECRET' \
-    --project '<ProjectName>' \
-    --pipeline-name 'AzOps - Push' \
-    --secret true \
-    --value ''
-```
