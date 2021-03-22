@@ -41,7 +41,7 @@ az pipelines create \
     --name 'AzOps - Pull' --branch main --repository Example --repository-type tfsgit --yaml-path .pipelines/pull.yml
 
 az pipelines create \
- --name 'AzOps - Push' --branch main --repository Example --repository-type tfsgit --yaml-path .pipelines/push.yml
+    --name 'AzOps - Push' --branch main --repository Example --repository-type tfsgit --yaml-path .pipelines/push.yml
 ```
 
 Variables
