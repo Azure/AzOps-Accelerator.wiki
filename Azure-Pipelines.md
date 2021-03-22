@@ -17,7 +17,6 @@ The following commands require the [Azure CLI](https://docs.microsoft.com/en-us/
 
 > Before running the following commands, the '(replace)' values need to be updated.
 
-
 Project - _Create the new project within a specific organization_
 
 ```bash
@@ -75,6 +74,24 @@ az pipelines variable create \
 
 az pipelines variable create \
     --name 'ARM_CLIENT_SECRET' --pipeline-name 'AzOps - Push' --secret true --value '(replace)'
+```
+
+Policy - _Add build validation policy to push changes_
+
+```bash
+az pipelines show \
+    --name 'AzOps - Push'
+
+az repos policy build create \
+    --blocking true \
+    --branch main \
+    --display-name 'Push' \
+    --enabled true \
+    --build-definition-id (replace) \
+    --repository-id (replace) \
+    --queue-on-source-update-only false \
+    --manual-queue-only false \
+    --valid-duration 0
 ```
 
 ---
