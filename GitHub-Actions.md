@@ -1,8 +1,8 @@
 ### In this guide
 
 - [Portal](#portal)
-  - [Create the repository](#create-repository)
-  - [Configure the secrets](#configure-secrets)
+  - [Create the repository](#create-the-repository)
+  - [Configure the secrets](#configure-the-secrets)
   - [Useful snippets](#snippets)
 - [Commands](#commands)
 
@@ -10,7 +10,7 @@
 
 ### Portal
 
-#### Create repository
+#### Create the repository
 
 Browse to the [AzOps Accelerator](https://github.com/azure/azops-accelerator), and select *Use this template*
 
