@@ -11,5 +11,6 @@ Guides
 * [Private Feeds](https://github.com/azure/azops-accelerator/wiki/private-feeds)
   * [Azure Artifacts](https://github.com/azure/azops-accelerator/wiki/azure-artifacts)
   * [GitHub Packages](https://github.com/Azure/AzOps-Accelerator/wiki/GitHub-Packages)
+* [Settings](https://github.com/azure/azops-accelerator/wiki/settings)
 * [Troubleshooting](https://github.com/azure/azops-accelerator/wiki/troubleshooting)
 * [FAQ](https://github.com/azure/azops-accelerator/wiki/frequently-asked-questions)
