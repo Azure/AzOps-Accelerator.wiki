@@ -1,5 +1,6 @@
 Guides
 
+* [Home](https://github.com/azure/azops-accelerator/wiki/home)
 * [Introduction](https://github.com/azure/azops-accelerator/wiki/introduction)
 * [Prerequisites](https://github.com/azure/azops-accelerator/wiki/prerequisites)
 * [Getting Started](https://github.com/azure/azops-accelerator/wiki/getting-started)
