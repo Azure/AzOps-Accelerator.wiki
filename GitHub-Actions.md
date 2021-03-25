@@ -7,6 +7,29 @@
 
 ---
 
+### Commands
+
+```bash
+az ad sp create-for-rbac --name "AzOps" --role owner --scope /
+```
+
+```bash
+gh repo create '<Name>' --template azure/azops-accelerator --private --confirm
+```
+
+```bash
+gh secret set 'ARM_TENANT_ID' -b "<Secret>"
+gh secret set 'ARM_SUBSCRIPTION_ID' -b "<Secret>"
+gh secret set 'ARM_CLIENT_ID' -b "<Secret>"
+gh secret set 'ARM_CLIENT_SECRET' -b "<Secret>"
+```
+
+```bash
+gh api -X POST /repos/:owner/:repo/dispatches -f event_type='Enterprise-Scale Deployment'
+```
+
+---
+
 ### Portal
 
 #### Create the repository
@@ -37,23 +60,4 @@ Select the *Options* sections, untick *Merge commits* and *Rebase merging*.
 
 ---
 
-### Commands
 
-```bash
-az ad sp create-for-rbac --name "AzOps" --role owner --scope /
-```
-
-```bash
-gh repo create '<Name>' --template azure/azops-accelerator --private --confirm
-```
-
-```bash
-gh secret set 'ARM_TENANT_ID' -b "<Secret>"
-gh secret set 'ARM_SUBSCRIPTION_ID' -b "<Secret>"
-gh secret set 'ARM_CLIENT_ID' -b "<Secret>"
-gh secret set 'ARM_CLIENT_SECRET' -b "<Secret>"
-```
-
-```bash
-gh api -X POST /repos/:owner/:repo/dispatches -f event_type='Enterprise-Scale Deployment'
-```
