@@ -1,1 +1,1 @@
-*This wiki is currently under development*
+_Coming soon_
