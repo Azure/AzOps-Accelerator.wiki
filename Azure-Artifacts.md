@@ -1,48 +1,111 @@
+_Under development_
+
 ### In this guide
 
-- [Prerequistes](#prerequistes)
-- [Move the file](#move-the-file)
-- [Configure the pipeline](#configure-the-pipeline)
-- [Configure the feed](#configure-the-feed)
+- [Project](#project)
+- [Repository - Import](#repository-import)
+- [Repository - Sync](#repository-sync)
+- [Artifacts - Release](#artifacts-release)
+- [Workflows]
 
 ---
 
-## Automated
+### Project
 
-### Module
+{Description}
 
-The first part of setting up an internal feed for the AzOps-Accelerator is to create an internal PowerShell repository and in this case we're setting up Azure Artifacts which is a NuGet feed.
+{Image}
 
-#### Prerequistes
+### Repository - Import
 
-Follow the Getting Started guide for [Azure Pipelines](#./Azure-Pipelines.md)
+{Description}
 
----
+{Image}
 
-#### Move the files
+### Repository - Sync
 
-It's recommended to move the `sync.yml` template from to the root of the `.pipelines` directory.
+#### Add the repository permissions
 
----
+> This is to allow the Sync pipeline to keep the repository up to date
 
-#### Configure the pipeline
+- Navigate to the repository permissions
+- Select the 'Project' Build Service ('Organisation') user account
+- Set Allow on the Contribute option
 
-Create a new pipeline, selecting the existing files:
+#### Create the pipeline
 
-- .pipelines/sync.yml
+- Browse to the Azure Pipelines section
+- Select `Create Pipeline`
+- Select `Azure Repos Git`
+- Select the repository
+- Select `Existing Azure Pipelines YAML file`
+- Select `/.pipelines/sync.yml`
+- Select the arrow next to `Run` and `Save`
+- Select the three dots on the top right
+- Select `Rename/move pipelines`
+- Update the name to `Sync` or other desire
 
-It's recommended to name the pipeline `AzOps - Sync`.
+#### Run the pipelines
 
----
+- Run the sync pipeline and validate there aren't any errors
+- The sync stage should display `Already up to date.` and `Everything up-to-date` in the logs
 
-#### Configure the feed
+### Artifacts - Release
 
-Navigate to Azure Artifacts within the project.
+#### Create the feed
 
-Select the visibility option based upon your organization preference. In the example we're using the project as the scope boundary.
+- Navigate to the `Azure Artifacts`
+- Select `Create Feed`
+- Provide a name, this will be used later in the release pipeline
+- Select default options
+- Select organization scope
 
-![Create a new feed](./Media/Feeds/New-Feed.png)
+#### Add the feed permissions
 
-### Workflow
+- Navigate to the created feed
+- Add the Example Build Service (lytill) account as a contributor
+- Add the AzTest Build Service (lytill) account as a contributor
 
-## Manual
+#### Create the pipeline
+
+- Browse to the Azure Pipelines section
+- Select `Create Pipeline`
+- Select `Azure Repos Git`
+- Select the repository
+- Select `Existing Azure Pipelines YAML file`
+- Select `/.pipelines/release.yml`
+- Select `Variables`
+- Select `New variable`
+- Add a new variable named `FEED_NAME` with the name of the feeds
+- Add the value from the previous section and `Save`
+- Select the arrow next to `Run` and `Save`
+- Select the three dots on the top right
+- Select `Rename/move pipelines`
+- Update the name to `Release` or other desire
+- Edit the `Release` pipeline
+- Select the three dots on the top right
+- Select `Triggers`
+- Select `Override the YAML continuous integration trigger from here`
+- Select `Disable continuous integration`
+- Select arrow and `Save`
+
+#### Run the pipeline
+
+- Run the release pipeline to upload the first verrsions of the
+
+### Workflows
+
+Azure Pipelines
+
+```yml
+- task: PowerShell@2
+  displayName: "Dependencies"
+  inputs:
+    targetType: "inline"
+    script: |
+      $credential = New-Object System.Management.Automation.PSCredential("$(System.AccessToken)",(ConvertTo-SecureString -String $(System.AccessToken) -AsPlainText -Force))
+      Register-PackageSource -Name 'AzureArtifacts' -ProviderName 'PowerShellGet' -Location https://pkgs.dev.azure.com/{orgName}/_packaging/{feedName}/nuget/v2/ -Credential $credential
+      $module = Find-Module -Name AzOps -AllowPrerelease -Repository 'AzureArtifacts' -Credential $credential
+      $module.Dependencies | ForEach-Object { Install-Module -Name $_.Name -RequiredVersion $_.MinimumVersion -Repository 'AzureArtifacts' -Credential $credential -Force }
+      Install-Module -Name AzOps -AllowPrerelease -Repository 'AzureArtifacts' -Credential $credential -Force
+```
