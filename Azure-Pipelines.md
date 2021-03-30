@@ -1,4 +1,4 @@
-_Under development_
+_Coming soon_
 
 ### In this guide
 
