@@ -18,7 +18,7 @@ _Under development_
 The following commands require the [Azure CLI](https://docs.microsoft.com/en-us/cli/azure/) and the [DevOps Extension](https://docs.microsoft.com/en-us/azure/devops/cli/?view=azure-devops).
 
 > Before running the following commands, the '(replace)' values need to be updated.  
-> The only manual step required is to add the permissions within the UI on the repository for the build service.
+> Manual step required is to add the permissions within the UI on the repository for the build service.
 
 Project - _Create the new project within a specific organization_
 
