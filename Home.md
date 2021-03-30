@@ -1,1 +1,1 @@
-*This wiki is currently under development and subject to change.*
+*This wiki is currently under development*
