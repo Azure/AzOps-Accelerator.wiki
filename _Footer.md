@@ -1,1 +1,2 @@
-This Wiki is actively being developed, if you discover any documentation bugs please raise issues within the [AzOps](https://github.com/azure/azops) repository.
+**This Wiki is actively being developed**.  
+If you discover any documentation bugs, please raise them as an as an [issue](https://github.com/azure/azops/issues).
