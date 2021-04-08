@@ -1,4 +1,5 @@
-_Coming soon_
+_Coming soon_  
+
 | Id | Name                                 | Default | Description |
 |----|--------------------------------------|---------|-------------|
 | 01 | AllInOneTemplate                     |         |             |
