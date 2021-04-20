@@ -9,13 +9,14 @@ These settings were previously exposed as variables directly in the pipelines - 
 
 ### 2. Inline replace azops-pull.yml / azops-push.yml with the new pull.yml/push.yml pipelines 
 
-### 3. Replace AZURE_CREDENTIALS secret with the following four secrets. You do not need to create a new service principal
+### 3. Replace AZURE_CREDENTIALS secret with the following four secrets.
 ```
 - ARM_TENANT_ID
 - ARM_SUBSCRIPTION_ID
 - ARM_CLIENT_ID
 - ARM_CLIENT_SECRET
 ```
+> Note that you do not need to create a new service principal
 ### 4. _(Optional)_ Rename azops/ folder to root/
 This will need to be pushed into main without triggering the push pipeline, when you run the next Pull it'll regenerate with the root/ path.
 
