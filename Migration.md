@@ -9,7 +9,7 @@ These settings were previously exposed as variables directly in the pipelines - 
 
 ### 2. Inline replace azops-pull.yml / azops-push.yml with the new pull.yml/push.yml pipelines 
 
-### 3. Replace AZURE_CREDENTIALS secret with the following four secrets.
+### 3. Replace AZURE_CREDENTIALS secret with the following four secrets
 ```
 - ARM_TENANT_ID
 - ARM_SUBSCRIPTION_ID
