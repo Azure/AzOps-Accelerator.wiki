@@ -1,4 +1,10 @@
-The following steps create a Service Principal with the required permissions, assign the Service Principal at the required scope and associate the necessary directory permissions. The PowerShell snippets provided below simplify this process. You may need to elevate your access in Azure before being able to create a root scoped assignment.
+### Steps
+
+- Create the Service Principal
+- Assign the permissions at the required scope (/)
+- Assign the Directory role permissions
+
+The PowerShell snippets provided below simplify this process. You may need to elevate your access in Azure before being able to create a root scoped assignment.
 
 Please check if the _Az_ and _AzureAD_ modules are installed locally before executing these scripts. Alternatively, these command can be run within a Cloud Shell instance.
 
