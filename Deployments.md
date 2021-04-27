@@ -1,4 +1,4 @@
-## Deploy your own ARM templates with AzOps
+## Deploying your own ARM templates with AzOps
 
 This article describes how AzOps can be used to deploy resources in Azure by using ARM template and parameters files. This capability enables to bring “your own” ARM template to deploy resources in Azure at any scope.
 
