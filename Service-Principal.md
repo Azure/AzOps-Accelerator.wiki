@@ -43,7 +43,7 @@ Install-Module -Name AzureAD
 Connect-AzureAD
 
 #
-# Get AzOps Service Principal from Azure AD
+# Get Service Principal from Azure AD
 #
 $servicePrincipal = Get-AzureADServicePrincipal -Filter "DisplayName eq 'AzOps'"
 
