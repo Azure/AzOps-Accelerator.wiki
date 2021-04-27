@@ -1,4 +1,4 @@
-This article describes how AzOps GitHub Actions can be used to create landing zones (subscriptions) into management groups using ARM templates. In the following steps we'll assign the _Enrollment account subscription creator_ role to a SPN as illustrated in the following article:
+This article describes how AzOps can be used to create landing zones (subscriptions) into management groups using ARM templates. In the following steps we'll assign the _Enrollment account subscription creator_ role to a SPN as illustrated in the following article:
 
 ![EA account / Service Principal](media/ea-account-spn.png)
 
