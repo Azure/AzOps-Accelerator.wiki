@@ -1,12 +1,12 @@
-# Deploy your own ARM templates with AzOps
+## Deploy your own ARM templates with AzOps
 
 This article describes how AzOps can be used to deploy resources in Azure by using ARM template and parameters files. This capability enables to bring “your own” ARM template to deploy resources in Azure at any scope.
 
-## About AzOps for ARM template deployments
+### About AzOps for ARM template deployments
 
 AzOps is a deployment pipeline that is intended for ARM template deployments in Azure. AzOps is not intended to be used as a single deployment pipeline for the Enterprise-Scale platform as well as all application teams for deploying resources in their landing zones. However, individual application teams can implement their own AzOps or DevOps pipeline to deploy resources in their landing zones as needed.
 
-## Deployment scopes with AzOps
+### Deployment scopes with AzOps
 
 AzOps allows you to deploy your own templates at the following scopes:
 
@@ -21,7 +21,7 @@ The following picture depicts these deployment scopes:
 
 ![Hierachy](./Media/Hierachy.png)
 
-## How to deploy ARM templates with AzOps
+### How to deploy ARM templates with AzOps
 
 To deploy an ARM template and its corresponding parameters file by using the AzOps, it is only required to copy the ARM template and parameters file into the desired scope in a feature branch in your local clone of the GitHub repo. Once you have copied your ARM template and parameters file at the desired scope submit a pull request. This will instruct AzOps to deploy the ARM template into the corresponding scope in Azure.
 
