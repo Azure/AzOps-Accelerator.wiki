@@ -3,6 +3,7 @@
 - [General](#general)
 - [GitHub Actions](#github-actions)
 - [Azure Pipelines](#azure-pipelines)
+- [Windows](#windows)
 
 ## General
 
@@ -37,3 +38,20 @@ The Get-AzureADDirectoryRole only returns roles which have at least one assignme
 
 Conversion from JSON failed with error: Input string is not a valid number - AzOps Pull Run Container
 Ensure that you're using the $escapedServicePrincipalJson variable string from the script at the beginning of this article. If you use an unescaped JSON string then this error will occur.
+
+## Windows
+
+Enabling long paths on Windows
+The Git clone below and AzOps GitHub Action implementation requires that you enable long paths in Windows. To enable this, execute the following command from a terminal with elevated privileges:
+
+```
+REG ADD "HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\FileSystem" /v LongPathsEnabled /t REG_DWORD /d 1 /f
+```
+
+You will also need to execute the following command line from an elevated terminal:
+
+```
+git config --system core.longpaths true
+```
+
+Restart your computer to ensure changes take effect.
