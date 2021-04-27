@@ -53,11 +53,14 @@ $servicePrincipal = Get-AzureADServicePrincipal -Filter "DisplayName eq 'AzOps'"
 $directoryRole = Get-AzureADDirectoryRole -Filter "DisplayName eq 'Directory Readers'"
 
 if ($directoryRole -eq $null) {
-    Write-Output "Directory Reader role not found. This usually occurs when the role has not yet been used in your directory"
-    Write-Output "As a workaround, try assigning this role manually to the AzOps App in the Azure portal"
+    Write-Warning "Directory Reader role not found"
+    Write-Output ""
 }
 else {
     # Add service principal to Directory Role
     Add-AzureADDirectoryRoleMember -ObjectId $directoryRole.ObjectId -RefObjectId $servicePrincipal.ObjectId
 }
 ```
+
+If you receiving the warning message "Directory Reader role not found."  this usually occurs when the role has not yet been used in your directory.
+As a workaround, try assigning this role manually to the AzOps App in the Azure portal
