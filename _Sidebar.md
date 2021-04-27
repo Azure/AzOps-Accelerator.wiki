@@ -7,6 +7,8 @@
 * [Getting Started](https://github.com/azure/azops-accelerator/wiki/getting-started)
   * [GitHub Actions](https://github.com/azure/azops-accelerator/wiki/github-actions)
   * [Azure Pipelines](https://github.com/azure/azops-accelerator/wiki/azure-pipelines)
+* [Deployments](https://github.com/azure/azops-accelerator/wiki/deployments)
+  * [Subscriptions](https://github.com/azure/azops-accelerator/wiki/subscriptions)
 * [Templates](https://github.com/azure/azops-accelerator/wiki/templates)
   * [Pull](https://github.com/azure/azops-accelerator/wiki/pull)
   * [Push](https://github.com/azure/azops-accelerator/wiki/push)
