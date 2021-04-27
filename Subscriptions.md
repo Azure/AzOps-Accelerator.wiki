@@ -1,6 +1,6 @@
 This article describes how AzOps can be used to create landing zones (subscriptions) into management groups using ARM templates. In the following steps we'll assign the _Enrollment account subscription creator_ role to a SPN as illustrated in the following article:
 
-![EA account / Service Principal](media/ea-account-spn.png)
+![EA account / Service Principal](./Media/Subscriptions.png)
 
 ## Pre-requisites
 
@@ -21,7 +21,7 @@ To grant your (AzOps) Service Principal permissions to create subscriptions unde
 Login with the enrollment account (e.g. with `Login-AzAccount`) and execute the following commands to fetch a valid access token for the account:
 
 ```powershell
-# Provide the objectId of the service principal to grant access to enrolment account. 
+# Provide the objectId of the service principal to grant access to enrolment account.
 $spnObjectId = (Get-AzADServicePrincipal -DisplayName "MyAzOpsSPN").Id
 
 # Get context for the signed in enrolment account
