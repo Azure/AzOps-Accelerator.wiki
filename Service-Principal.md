@@ -62,5 +62,5 @@ else {
 }
 ```
 
-If you receiving the warning message "Directory Reader role not found."  this usually occurs when the role has not yet been used in your directory.
-As a workaround, try assigning this role manually to the AzOps App in the Azure portal
+> If you receiving the warning message "Directory Reader role not found."  this usually occurs when the role has not yet been used in your directory.
+> As a workaround, try assigning this role manually to the AzOps App in the Azure portal
