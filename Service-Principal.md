@@ -4,6 +4,8 @@ The PowerShell snippets provided below simplify this process. You may need to el
 
 Please check if the Az and AzureAD modules are installed before executing these scripts.
 
+### Azure
+
 ```powershell
 #
 # Install module
@@ -29,6 +31,8 @@ Write-Host "ARM_SUBSCRIPTION_ID: $((Get-AzContext).Subscription.Id)"
 Write-Host "ARM_CLIENT_ID: $($servicePrincipal.ApplicationId)"
 Write-Host "ARM_CLIENT_SECRET: $($servicePrincipal.Secret))"
 ```
+
+### AzureAD
 
 ```powershell
 #
