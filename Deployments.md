@@ -19,7 +19,7 @@ Since Enterprise-Scale is focusing on platform capabilities, it is recommend to 
 
 The following picture depicts these deployment scopes:
 
-![_Figure_](./media/deployment-scopes.png)
+![Hierachy](./Media/Hierachy.png)
 
 ## How to deploy ARM templates with AzOps
 
@@ -37,9 +37,9 @@ To demonstrate this capability, we will use a custom ARM template to deploy a po
 
     The picture below depicts an example configuration, where it is desired to deploy this policy definition at the **esiab** management group:
 
-    ![_Figure_](./media/sample-deployment-scope.png)
+    ![_Figure_](./Media/Folders.png)
 
-    > Important:  
+    > Important:
     > The parameters file must have the same name as your template file, and must be followed by .parameters.json. In our example, if the template file is called policyDef-NamingConvention.json, the parameters file must be called policyDef-NamingConvention.**parameters**.json.
     > Ensure that the provided template files correspond with the deployment scope. (e.g. subscription scope deployment require subscription ARM deployment template)
 
