@@ -39,6 +39,8 @@ The Get-AzureADDirectoryRole only returns roles which have at least one assignme
 Conversion from JSON failed with error: Input string is not a valid number - AzOps Pull Run Container
 Ensure that you're using the $escapedServicePrincipalJson variable string from the script at the beginning of this article. If you use an unescaped JSON string then this error will occur.
 
+---
+
 ## Windows
 
 Enabling long paths on Windows
