@@ -50,16 +50,14 @@ Connect-AzureAD
 $servicePrincipal = Get-AzureADServicePrincipal -Filter "DisplayName eq 'AzOps'"
 
 #
-# Get Azure AD Directory Role
+# Assign Azure AD Directory Role
 #
 $directoryRole = Get-AzureADDirectoryRole -Filter "DisplayName eq 'Directory Readers'"
 
 if ($directoryRole -eq $null) {
     Write-Warning "Directory Reader role not found"
-    Write-Output ""
 }
 else {
-    # Add service principal to Directory Role
     Add-AzureADDirectoryRoleMember -ObjectId $directoryRole.ObjectId -RefObjectId $servicePrincipal.ObjectId
 }
 ```
