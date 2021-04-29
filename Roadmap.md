@@ -1,8 +1,6 @@
-_Coming soon_
+> Active work item tracking can be found [here](https://github.com/Azure/AzOps/projects/1)
 
-Active work item tracking can be found [here](https://github.com/Azure/AzOps/projects/1)
-
-Workflows
+## Workflows
 
 * Validation (What-If API)
 * Approval (Gates - Environments)
