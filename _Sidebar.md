@@ -16,6 +16,7 @@
   * [Azure Artifacts](https://github.com/azure/azops-accelerator/wiki/azure-artifacts)
   * [GitHub Packages](https://github.com/Azure/AzOps-Accelerator/wiki/GitHub-Packages)
 * [Settings](https://github.com/azure/azops-accelerator/wiki/settings)
+* [Updates](https://github.com/Azure/AzOps-Accelerator/wiki/updates)
 * [Migration](https://github.com/azure/azops-accelerator/wiki/migration)
 * [Roadmap](https://github.com/azure/azops-accelerator/wiki/roadmap)
 * [Troubleshooting](https://github.com/azure/azops-accelerator/wiki/troubleshooting)
